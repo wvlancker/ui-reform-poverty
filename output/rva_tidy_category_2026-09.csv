@@ -1,0 +1,526 @@
+vintage,file,sex,level,unit,breakdown,wave,n,suppressed
+2026-09,category,M,region,VL,Samenwonenden,w1_IS,793.0,False
+2026-09,category,M,region,VL,Samenwonenden,w1_UI,172.0,False
+2026-09,category,M,region,VL,Samenwonenden,w2,1146.0,False
+2026-09,category,M,region,VL,Samenwonenden,w3,2571.0,False
+2026-09,category,M,region,VL,Samenwonenden,w4,2180.0,False
+2026-09,category,M,region,VL,Samenwonenden,w5,160.0,False
+2026-09,category,M,region,VL,Samenwonenden,total,7022.0,False
+2026-09,category,M,region,VL,Gezinshoofden,w1_IS,112.0,False
+2026-09,category,M,region,VL,Gezinshoofden,w1_UI,204.0,False
+2026-09,category,M,region,VL,Gezinshoofden,w2,1422.0,False
+2026-09,category,M,region,VL,Gezinshoofden,w3,1799.0,False
+2026-09,category,M,region,VL,Gezinshoofden,w4,1324.0,False
+2026-09,category,M,region,VL,Gezinshoofden,w5,41.0,False
+2026-09,category,M,region,VL,Gezinshoofden,total,4902.0,False
+2026-09,category,M,region,VL,Alleenwonenden,w1_IS,242.0,False
+2026-09,category,M,region,VL,Alleenwonenden,w1_UI,471.0,False
+2026-09,category,M,region,VL,Alleenwonenden,w2,2054.0,False
+2026-09,category,M,region,VL,Alleenwonenden,w3,2580.0,False
+2026-09,category,M,region,VL,Alleenwonenden,w4,2404.0,False
+2026-09,category,M,region,VL,Alleenwonenden,w5,66.0,False
+2026-09,category,M,region,VL,Alleenwonenden,total,7817.0,False
+2026-09,category,M,region,VL,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,M,region,VL,Niet van toepassing,w1_UI,1.0,False
+2026-09,category,M,region,VL,Niet van toepassing,w2,5.0,False
+2026-09,category,M,region,VL,Niet van toepassing,w3,3.0,False
+2026-09,category,M,region,VL,Niet van toepassing,w4,7.0,False
+2026-09,category,M,region,VL,Niet van toepassing,w5,1.0,False
+2026-09,category,M,region,VL,Niet van toepassing,total,17.0,False
+2026-09,category,M,region,VL,Totaal,w1_IS,1147.0,False
+2026-09,category,M,region,VL,Totaal,w1_UI,848.0,False
+2026-09,category,M,region,VL,Totaal,w2,4627.0,False
+2026-09,category,M,region,VL,Totaal,w3,6953.0,False
+2026-09,category,M,region,VL,Totaal,w4,5915.0,False
+2026-09,category,M,region,VL,Totaal,w5,268.0,False
+2026-09,category,M,region,VL,Totaal,total,19758.0,False
+2026-09,category,M,region,BR,Samenwonenden,w1_IS,288.0,False
+2026-09,category,M,region,BR,Samenwonenden,w1_UI,210.0,False
+2026-09,category,M,region,BR,Samenwonenden,w2,1080.0,False
+2026-09,category,M,region,BR,Samenwonenden,w3,1812.0,False
+2026-09,category,M,region,BR,Samenwonenden,w4,1083.0,False
+2026-09,category,M,region,BR,Samenwonenden,w5,65.0,False
+2026-09,category,M,region,BR,Samenwonenden,total,4538.0,False
+2026-09,category,M,region,BR,Gezinshoofden,w1_IS,77.0,False
+2026-09,category,M,region,BR,Gezinshoofden,w1_UI,753.0,False
+2026-09,category,M,region,BR,Gezinshoofden,w2,2542.0,False
+2026-09,category,M,region,BR,Gezinshoofden,w3,1685.0,False
+2026-09,category,M,region,BR,Gezinshoofden,w4,982.0,False
+2026-09,category,M,region,BR,Gezinshoofden,w5,25.0,False
+2026-09,category,M,region,BR,Gezinshoofden,total,6064.0,False
+2026-09,category,M,region,BR,Alleenwonenden,w1_IS,300.0,False
+2026-09,category,M,region,BR,Alleenwonenden,w1_UI,747.0,False
+2026-09,category,M,region,BR,Alleenwonenden,w2,3125.0,False
+2026-09,category,M,region,BR,Alleenwonenden,w3,3025.0,False
+2026-09,category,M,region,BR,Alleenwonenden,w4,1452.0,False
+2026-09,category,M,region,BR,Alleenwonenden,w5,44.0,False
+2026-09,category,M,region,BR,Alleenwonenden,total,8693.0,False
+2026-09,category,M,region,BR,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,M,region,BR,Niet van toepassing,w1_UI,1.0,False
+2026-09,category,M,region,BR,Niet van toepassing,w2,4.0,False
+2026-09,category,M,region,BR,Niet van toepassing,w3,3.0,False
+2026-09,category,M,region,BR,Niet van toepassing,w4,2.0,False
+2026-09,category,M,region,BR,Niet van toepassing,w5,0.0,False
+2026-09,category,M,region,BR,Niet van toepassing,total,10.0,False
+2026-09,category,M,region,BR,Totaal,w1_IS,665.0,False
+2026-09,category,M,region,BR,Totaal,w1_UI,1711.0,False
+2026-09,category,M,region,BR,Totaal,w2,6751.0,False
+2026-09,category,M,region,BR,Totaal,w3,6525.0,False
+2026-09,category,M,region,BR,Totaal,w4,3519.0,False
+2026-09,category,M,region,BR,Totaal,w5,134.0,False
+2026-09,category,M,region,BR,Totaal,total,19305.0,False
+2026-09,category,M,region,WA,Samenwonenden,w1_IS,3261.0,False
+2026-09,category,M,region,WA,Samenwonenden,w1_UI,394.0,False
+2026-09,category,M,region,WA,Samenwonenden,w2,2291.0,False
+2026-09,category,M,region,WA,Samenwonenden,w3,3691.0,False
+2026-09,category,M,region,WA,Samenwonenden,w4,2606.0,False
+2026-09,category,M,region,WA,Samenwonenden,w5,183.0,False
+2026-09,category,M,region,WA,Samenwonenden,total,12426.0,False
+2026-09,category,M,region,WA,Gezinshoofden,w1_IS,849.0,False
+2026-09,category,M,region,WA,Gezinshoofden,w1_UI,962.0,False
+2026-09,category,M,region,WA,Gezinshoofden,w2,4003.0,False
+2026-09,category,M,region,WA,Gezinshoofden,w3,3206.0,False
+2026-09,category,M,region,WA,Gezinshoofden,w4,1917.0,False
+2026-09,category,M,region,WA,Gezinshoofden,w5,57.0,False
+2026-09,category,M,region,WA,Gezinshoofden,total,10994.0,False
+2026-09,category,M,region,WA,Alleenwonenden,w1_IS,1545.0,False
+2026-09,category,M,region,WA,Alleenwonenden,w1_UI,1354.0,False
+2026-09,category,M,region,WA,Alleenwonenden,w2,4147.0,False
+2026-09,category,M,region,WA,Alleenwonenden,w3,4085.0,False
+2026-09,category,M,region,WA,Alleenwonenden,w4,2807.0,False
+2026-09,category,M,region,WA,Alleenwonenden,w5,104.0,False
+2026-09,category,M,region,WA,Alleenwonenden,total,14042.0,False
+2026-09,category,M,region,WA,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,M,region,WA,Niet van toepassing,w1_UI,3.0,False
+2026-09,category,M,region,WA,Niet van toepassing,w2,7.0,False
+2026-09,category,M,region,WA,Niet van toepassing,w3,2.0,False
+2026-09,category,M,region,WA,Niet van toepassing,w4,0.0,False
+2026-09,category,M,region,WA,Niet van toepassing,w5,0.0,False
+2026-09,category,M,region,WA,Niet van toepassing,total,12.0,False
+2026-09,category,M,region,WA,Totaal,w1_IS,5655.0,False
+2026-09,category,M,region,WA,Totaal,w1_UI,2713.0,False
+2026-09,category,M,region,WA,Totaal,w2,10448.0,False
+2026-09,category,M,region,WA,Totaal,w3,10984.0,False
+2026-09,category,M,region,WA,Totaal,w4,7330.0,False
+2026-09,category,M,region,WA,Totaal,w5,344.0,False
+2026-09,category,M,region,WA,Totaal,total,37474.0,False
+2026-09,category,M,region,DG,Samenwonenden,w1_IS,12.0,False
+2026-09,category,M,region,DG,Samenwonenden,w1_UI,1.0,False
+2026-09,category,M,region,DG,Samenwonenden,w2,12.0,False
+2026-09,category,M,region,DG,Samenwonenden,w3,22.0,False
+2026-09,category,M,region,DG,Samenwonenden,w4,24.0,False
+2026-09,category,M,region,DG,Samenwonenden,w5,1.0,False
+2026-09,category,M,region,DG,Samenwonenden,total,72.0,False
+2026-09,category,M,region,DG,Gezinshoofden,w1_IS,2.0,False
+2026-09,category,M,region,DG,Gezinshoofden,w1_UI,4.0,False
+2026-09,category,M,region,DG,Gezinshoofden,w2,39.0,False
+2026-09,category,M,region,DG,Gezinshoofden,w3,41.0,False
+2026-09,category,M,region,DG,Gezinshoofden,w4,29.0,False
+2026-09,category,M,region,DG,Gezinshoofden,w5,0.0,False
+2026-09,category,M,region,DG,Gezinshoofden,total,115.0,False
+2026-09,category,M,region,DG,Alleenwonenden,w1_IS,8.0,False
+2026-09,category,M,region,DG,Alleenwonenden,w1_UI,12.0,False
+2026-09,category,M,region,DG,Alleenwonenden,w2,36.0,False
+2026-09,category,M,region,DG,Alleenwonenden,w3,41.0,False
+2026-09,category,M,region,DG,Alleenwonenden,w4,39.0,False
+2026-09,category,M,region,DG,Alleenwonenden,w5,0.0,False
+2026-09,category,M,region,DG,Alleenwonenden,total,136.0,False
+2026-09,category,M,region,DG,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,M,region,DG,Niet van toepassing,w1_UI,0.0,False
+2026-09,category,M,region,DG,Niet van toepassing,w2,0.0,False
+2026-09,category,M,region,DG,Niet van toepassing,w3,0.0,False
+2026-09,category,M,region,DG,Niet van toepassing,w4,0.0,False
+2026-09,category,M,region,DG,Niet van toepassing,w5,0.0,False
+2026-09,category,M,region,DG,Niet van toepassing,total,0.0,False
+2026-09,category,M,region,DG,Totaal,w1_IS,22.0,False
+2026-09,category,M,region,DG,Totaal,w1_UI,17.0,False
+2026-09,category,M,region,DG,Totaal,w2,87.0,False
+2026-09,category,M,region,DG,Totaal,w3,104.0,False
+2026-09,category,M,region,DG,Totaal,w4,92.0,False
+2026-09,category,M,region,DG,Totaal,w5,1.0,False
+2026-09,category,M,region,DG,Totaal,total,323.0,False
+2026-09,category,M,region,BE,Samenwonenden,w1_IS,4354.0,False
+2026-09,category,M,region,BE,Samenwonenden,w1_UI,777.0,False
+2026-09,category,M,region,BE,Samenwonenden,w2,4529.0,False
+2026-09,category,M,region,BE,Samenwonenden,w3,8096.0,False
+2026-09,category,M,region,BE,Samenwonenden,w4,5893.0,False
+2026-09,category,M,region,BE,Samenwonenden,w5,409.0,False
+2026-09,category,M,region,BE,Samenwonenden,total,24058.0,False
+2026-09,category,M,region,BE,Gezinshoofden,w1_IS,1040.0,False
+2026-09,category,M,region,BE,Gezinshoofden,w1_UI,1923.0,False
+2026-09,category,M,region,BE,Gezinshoofden,w2,8006.0,False
+2026-09,category,M,region,BE,Gezinshoofden,w3,6731.0,False
+2026-09,category,M,region,BE,Gezinshoofden,w4,4252.0,False
+2026-09,category,M,region,BE,Gezinshoofden,w5,123.0,False
+2026-09,category,M,region,BE,Gezinshoofden,total,22075.0,False
+2026-09,category,M,region,BE,Alleenwonenden,w1_IS,2095.0,False
+2026-09,category,M,region,BE,Alleenwonenden,w1_UI,2584.0,False
+2026-09,category,M,region,BE,Alleenwonenden,w2,9362.0,False
+2026-09,category,M,region,BE,Alleenwonenden,w3,9731.0,False
+2026-09,category,M,region,BE,Alleenwonenden,w4,6702.0,False
+2026-09,category,M,region,BE,Alleenwonenden,w5,214.0,False
+2026-09,category,M,region,BE,Alleenwonenden,total,30688.0,False
+2026-09,category,M,region,BE,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,M,region,BE,Niet van toepassing,w1_UI,5.0,False
+2026-09,category,M,region,BE,Niet van toepassing,w2,16.0,False
+2026-09,category,M,region,BE,Niet van toepassing,w3,8.0,False
+2026-09,category,M,region,BE,Niet van toepassing,w4,9.0,False
+2026-09,category,M,region,BE,Niet van toepassing,w5,1.0,False
+2026-09,category,M,region,BE,Niet van toepassing,total,39.0,False
+2026-09,category,M,region,BE,Totaal,w1_IS,7489.0,False
+2026-09,category,M,region,BE,Totaal,w1_UI,5289.0,False
+2026-09,category,M,region,BE,Totaal,w2,21913.0,False
+2026-09,category,M,region,BE,Totaal,w3,24566.0,False
+2026-09,category,M,region,BE,Totaal,w4,16856.0,False
+2026-09,category,M,region,BE,Totaal,w5,747.0,False
+2026-09,category,M,region,BE,Totaal,total,76860.0,False
+2026-09,category,V,region,VL,Samenwonenden,w1_IS,488.0,False
+2026-09,category,V,region,VL,Samenwonenden,w1_UI,267.0,False
+2026-09,category,V,region,VL,Samenwonenden,w2,1430.0,False
+2026-09,category,V,region,VL,Samenwonenden,w3,3272.0,False
+2026-09,category,V,region,VL,Samenwonenden,w4,2621.0,False
+2026-09,category,V,region,VL,Samenwonenden,w5,176.0,False
+2026-09,category,V,region,VL,Samenwonenden,total,8254.0,False
+2026-09,category,V,region,VL,Gezinshoofden,w1_IS,183.0,False
+2026-09,category,V,region,VL,Gezinshoofden,w1_UI,153.0,False
+2026-09,category,V,region,VL,Gezinshoofden,w2,1236.0,False
+2026-09,category,V,region,VL,Gezinshoofden,w3,2065.0,False
+2026-09,category,V,region,VL,Gezinshoofden,w4,851.0,False
+2026-09,category,V,region,VL,Gezinshoofden,w5,51.0,False
+2026-09,category,V,region,VL,Gezinshoofden,total,4539.0,False
+2026-09,category,V,region,VL,Alleenwonenden,w1_IS,114.0,False
+2026-09,category,V,region,VL,Alleenwonenden,w1_UI,287.0,False
+2026-09,category,V,region,VL,Alleenwonenden,w2,982.0,False
+2026-09,category,V,region,VL,Alleenwonenden,w3,774.0,False
+2026-09,category,V,region,VL,Alleenwonenden,w4,1211.0,False
+2026-09,category,V,region,VL,Alleenwonenden,w5,36.0,False
+2026-09,category,V,region,VL,Alleenwonenden,total,3404.0,False
+2026-09,category,V,region,VL,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,V,region,VL,Niet van toepassing,w1_UI,2.0,False
+2026-09,category,V,region,VL,Niet van toepassing,w2,7.0,False
+2026-09,category,V,region,VL,Niet van toepassing,w3,18.0,False
+2026-09,category,V,region,VL,Niet van toepassing,w4,8.0,False
+2026-09,category,V,region,VL,Niet van toepassing,w5,0.0,False
+2026-09,category,V,region,VL,Niet van toepassing,total,35.0,False
+2026-09,category,V,region,VL,Totaal,w1_IS,785.0,False
+2026-09,category,V,region,VL,Totaal,w1_UI,709.0,False
+2026-09,category,V,region,VL,Totaal,w2,3655.0,False
+2026-09,category,V,region,VL,Totaal,w3,6129.0,False
+2026-09,category,V,region,VL,Totaal,w4,4691.0,False
+2026-09,category,V,region,VL,Totaal,w5,263.0,False
+2026-09,category,V,region,VL,Totaal,total,16232.0,False
+2026-09,category,V,region,BR,Samenwonenden,w1_IS,255.0,False
+2026-09,category,V,region,BR,Samenwonenden,w1_UI,327.0,False
+2026-09,category,V,region,BR,Samenwonenden,w2,1466.0,False
+2026-09,category,V,region,BR,Samenwonenden,w3,2133.0,False
+2026-09,category,V,region,BR,Samenwonenden,w4,899.0,False
+2026-09,category,V,region,BR,Samenwonenden,w5,53.0,False
+2026-09,category,V,region,BR,Samenwonenden,total,5133.0,False
+2026-09,category,V,region,BR,Gezinshoofden,w1_IS,190.0,False
+2026-09,category,V,region,BR,Gezinshoofden,w1_UI,487.0,False
+2026-09,category,V,region,BR,Gezinshoofden,w2,2131.0,False
+2026-09,category,V,region,BR,Gezinshoofden,w3,2167.0,False
+2026-09,category,V,region,BR,Gezinshoofden,w4,677.0,False
+2026-09,category,V,region,BR,Gezinshoofden,w5,36.0,False
+2026-09,category,V,region,BR,Gezinshoofden,total,5688.0,False
+2026-09,category,V,region,BR,Alleenwonenden,w1_IS,193.0,False
+2026-09,category,V,region,BR,Alleenwonenden,w1_UI,449.0,False
+2026-09,category,V,region,BR,Alleenwonenden,w2,1188.0,False
+2026-09,category,V,region,BR,Alleenwonenden,w3,1250.0,False
+2026-09,category,V,region,BR,Alleenwonenden,w4,838.0,False
+2026-09,category,V,region,BR,Alleenwonenden,w5,40.0,False
+2026-09,category,V,region,BR,Alleenwonenden,total,3958.0,False
+2026-09,category,V,region,BR,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,V,region,BR,Niet van toepassing,w1_UI,1.0,False
+2026-09,category,V,region,BR,Niet van toepassing,w2,6.0,False
+2026-09,category,V,region,BR,Niet van toepassing,w3,8.0,False
+2026-09,category,V,region,BR,Niet van toepassing,w4,1.0,False
+2026-09,category,V,region,BR,Niet van toepassing,w5,1.0,False
+2026-09,category,V,region,BR,Niet van toepassing,total,17.0,False
+2026-09,category,V,region,BR,Totaal,w1_IS,638.0,False
+2026-09,category,V,region,BR,Totaal,w1_UI,1264.0,False
+2026-09,category,V,region,BR,Totaal,w2,4791.0,False
+2026-09,category,V,region,BR,Totaal,w3,5558.0,False
+2026-09,category,V,region,BR,Totaal,w4,2415.0,False
+2026-09,category,V,region,BR,Totaal,w5,130.0,False
+2026-09,category,V,region,BR,Totaal,total,14796.0,False
+2026-09,category,V,region,WA,Samenwonenden,w1_IS,2370.0,False
+2026-09,category,V,region,WA,Samenwonenden,w1_UI,511.0,False
+2026-09,category,V,region,WA,Samenwonenden,w2,2390.0,False
+2026-09,category,V,region,WA,Samenwonenden,w3,3833.0,False
+2026-09,category,V,region,WA,Samenwonenden,w4,2661.0,False
+2026-09,category,V,region,WA,Samenwonenden,w5,178.0,False
+2026-09,category,V,region,WA,Samenwonenden,total,11943.0,False
+2026-09,category,V,region,WA,Gezinshoofden,w1_IS,1667.0,False
+2026-09,category,V,region,WA,Gezinshoofden,w1_UI,566.0,False
+2026-09,category,V,region,WA,Gezinshoofden,w2,3366.0,False
+2026-09,category,V,region,WA,Gezinshoofden,w3,3450.0,False
+2026-09,category,V,region,WA,Gezinshoofden,w4,1454.0,False
+2026-09,category,V,region,WA,Gezinshoofden,w5,79.0,False
+2026-09,category,V,region,WA,Gezinshoofden,total,10582.0,False
+2026-09,category,V,region,WA,Alleenwonenden,w1_IS,988.0,False
+2026-09,category,V,region,WA,Alleenwonenden,w1_UI,833.0,False
+2026-09,category,V,region,WA,Alleenwonenden,w2,1696.0,False
+2026-09,category,V,region,WA,Alleenwonenden,w3,1327.0,False
+2026-09,category,V,region,WA,Alleenwonenden,w4,1519.0,False
+2026-09,category,V,region,WA,Alleenwonenden,w5,58.0,False
+2026-09,category,V,region,WA,Alleenwonenden,total,6421.0,False
+2026-09,category,V,region,WA,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,V,region,WA,Niet van toepassing,w1_UI,4.0,False
+2026-09,category,V,region,WA,Niet van toepassing,w2,14.0,False
+2026-09,category,V,region,WA,Niet van toepassing,w3,1.0,False
+2026-09,category,V,region,WA,Niet van toepassing,w4,2.0,False
+2026-09,category,V,region,WA,Niet van toepassing,w5,0.0,False
+2026-09,category,V,region,WA,Niet van toepassing,total,21.0,False
+2026-09,category,V,region,WA,Totaal,w1_IS,5025.0,False
+2026-09,category,V,region,WA,Totaal,w1_UI,1914.0,False
+2026-09,category,V,region,WA,Totaal,w2,7466.0,False
+2026-09,category,V,region,WA,Totaal,w3,8611.0,False
+2026-09,category,V,region,WA,Totaal,w4,5636.0,False
+2026-09,category,V,region,WA,Totaal,w5,315.0,False
+2026-09,category,V,region,WA,Totaal,total,28967.0,False
+2026-09,category,V,region,DG,Samenwonenden,w1_IS,20.0,False
+2026-09,category,V,region,DG,Samenwonenden,w1_UI,1.0,False
+2026-09,category,V,region,DG,Samenwonenden,w2,16.0,False
+2026-09,category,V,region,DG,Samenwonenden,w3,34.0,False
+2026-09,category,V,region,DG,Samenwonenden,w4,45.0,False
+2026-09,category,V,region,DG,Samenwonenden,w5,3.0,False
+2026-09,category,V,region,DG,Samenwonenden,total,119.0,False
+2026-09,category,V,region,DG,Gezinshoofden,w1_IS,13.0,False
+2026-09,category,V,region,DG,Gezinshoofden,w1_UI,3.0,False
+2026-09,category,V,region,DG,Gezinshoofden,w2,24.0,False
+2026-09,category,V,region,DG,Gezinshoofden,w3,28.0,False
+2026-09,category,V,region,DG,Gezinshoofden,w4,16.0,False
+2026-09,category,V,region,DG,Gezinshoofden,w5,1.0,False
+2026-09,category,V,region,DG,Gezinshoofden,total,85.0,False
+2026-09,category,V,region,DG,Alleenwonenden,w1_IS,6.0,False
+2026-09,category,V,region,DG,Alleenwonenden,w1_UI,5.0,False
+2026-09,category,V,region,DG,Alleenwonenden,w2,24.0,False
+2026-09,category,V,region,DG,Alleenwonenden,w3,12.0,False
+2026-09,category,V,region,DG,Alleenwonenden,w4,24.0,False
+2026-09,category,V,region,DG,Alleenwonenden,w5,0.0,False
+2026-09,category,V,region,DG,Alleenwonenden,total,71.0,False
+2026-09,category,V,region,DG,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,V,region,DG,Niet van toepassing,w1_UI,0.0,False
+2026-09,category,V,region,DG,Niet van toepassing,w2,0.0,False
+2026-09,category,V,region,DG,Niet van toepassing,w3,0.0,False
+2026-09,category,V,region,DG,Niet van toepassing,w4,0.0,False
+2026-09,category,V,region,DG,Niet van toepassing,w5,0.0,False
+2026-09,category,V,region,DG,Niet van toepassing,total,0.0,False
+2026-09,category,V,region,DG,Totaal,w1_IS,39.0,False
+2026-09,category,V,region,DG,Totaal,w1_UI,9.0,False
+2026-09,category,V,region,DG,Totaal,w2,64.0,False
+2026-09,category,V,region,DG,Totaal,w3,74.0,False
+2026-09,category,V,region,DG,Totaal,w4,85.0,False
+2026-09,category,V,region,DG,Totaal,w5,4.0,False
+2026-09,category,V,region,DG,Totaal,total,275.0,False
+2026-09,category,V,region,BE,Samenwonenden,w1_IS,3133.0,False
+2026-09,category,V,region,BE,Samenwonenden,w1_UI,1106.0,False
+2026-09,category,V,region,BE,Samenwonenden,w2,5302.0,False
+2026-09,category,V,region,BE,Samenwonenden,w3,9272.0,False
+2026-09,category,V,region,BE,Samenwonenden,w4,6226.0,False
+2026-09,category,V,region,BE,Samenwonenden,w5,410.0,False
+2026-09,category,V,region,BE,Samenwonenden,total,25449.0,False
+2026-09,category,V,region,BE,Gezinshoofden,w1_IS,2053.0,False
+2026-09,category,V,region,BE,Gezinshoofden,w1_UI,1209.0,False
+2026-09,category,V,region,BE,Gezinshoofden,w2,6757.0,False
+2026-09,category,V,region,BE,Gezinshoofden,w3,7710.0,False
+2026-09,category,V,region,BE,Gezinshoofden,w4,2998.0,False
+2026-09,category,V,region,BE,Gezinshoofden,w5,167.0,False
+2026-09,category,V,region,BE,Gezinshoofden,total,20894.0,False
+2026-09,category,V,region,BE,Alleenwonenden,w1_IS,1301.0,False
+2026-09,category,V,region,BE,Alleenwonenden,w1_UI,1574.0,False
+2026-09,category,V,region,BE,Alleenwonenden,w2,3890.0,False
+2026-09,category,V,region,BE,Alleenwonenden,w3,3363.0,False
+2026-09,category,V,region,BE,Alleenwonenden,w4,3592.0,False
+2026-09,category,V,region,BE,Alleenwonenden,w5,134.0,False
+2026-09,category,V,region,BE,Alleenwonenden,total,13854.0,False
+2026-09,category,V,region,BE,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,V,region,BE,Niet van toepassing,w1_UI,7.0,False
+2026-09,category,V,region,BE,Niet van toepassing,w2,27.0,False
+2026-09,category,V,region,BE,Niet van toepassing,w3,27.0,False
+2026-09,category,V,region,BE,Niet van toepassing,w4,11.0,False
+2026-09,category,V,region,BE,Niet van toepassing,w5,1.0,False
+2026-09,category,V,region,BE,Niet van toepassing,total,73.0,False
+2026-09,category,V,region,BE,Totaal,w1_IS,6487.0,False
+2026-09,category,V,region,BE,Totaal,w1_UI,3896.0,False
+2026-09,category,V,region,BE,Totaal,w2,15976.0,False
+2026-09,category,V,region,BE,Totaal,w3,20372.0,False
+2026-09,category,V,region,BE,Totaal,w4,12827.0,False
+2026-09,category,V,region,BE,Totaal,w5,712.0,False
+2026-09,category,V,region,BE,Totaal,total,60270.0,False
+2026-09,category,T,region,VL,Samenwonenden,w1_IS,1281.0,False
+2026-09,category,T,region,VL,Samenwonenden,w1_UI,439.0,False
+2026-09,category,T,region,VL,Samenwonenden,w2,2576.0,False
+2026-09,category,T,region,VL,Samenwonenden,w3,5843.0,False
+2026-09,category,T,region,VL,Samenwonenden,w4,4801.0,False
+2026-09,category,T,region,VL,Samenwonenden,w5,336.0,False
+2026-09,category,T,region,VL,Samenwonenden,total,15276.0,False
+2026-09,category,T,region,VL,Gezinshoofden,w1_IS,295.0,False
+2026-09,category,T,region,VL,Gezinshoofden,w1_UI,357.0,False
+2026-09,category,T,region,VL,Gezinshoofden,w2,2658.0,False
+2026-09,category,T,region,VL,Gezinshoofden,w3,3864.0,False
+2026-09,category,T,region,VL,Gezinshoofden,w4,2175.0,False
+2026-09,category,T,region,VL,Gezinshoofden,w5,92.0,False
+2026-09,category,T,region,VL,Gezinshoofden,total,9441.0,False
+2026-09,category,T,region,VL,Alleenwonenden,w1_IS,356.0,False
+2026-09,category,T,region,VL,Alleenwonenden,w1_UI,758.0,False
+2026-09,category,T,region,VL,Alleenwonenden,w2,3036.0,False
+2026-09,category,T,region,VL,Alleenwonenden,w3,3354.0,False
+2026-09,category,T,region,VL,Alleenwonenden,w4,3615.0,False
+2026-09,category,T,region,VL,Alleenwonenden,w5,102.0,False
+2026-09,category,T,region,VL,Alleenwonenden,total,11221.0,False
+2026-09,category,T,region,VL,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,T,region,VL,Niet van toepassing,w1_UI,3.0,False
+2026-09,category,T,region,VL,Niet van toepassing,w2,12.0,False
+2026-09,category,T,region,VL,Niet van toepassing,w3,21.0,False
+2026-09,category,T,region,VL,Niet van toepassing,w4,15.0,False
+2026-09,category,T,region,VL,Niet van toepassing,w5,1.0,False
+2026-09,category,T,region,VL,Niet van toepassing,total,52.0,False
+2026-09,category,T,region,VL,Totaal,w1_IS,1932.0,False
+2026-09,category,T,region,VL,Totaal,w1_UI,1557.0,False
+2026-09,category,T,region,VL,Totaal,w2,8282.0,False
+2026-09,category,T,region,VL,Totaal,w3,13082.0,False
+2026-09,category,T,region,VL,Totaal,w4,10606.0,False
+2026-09,category,T,region,VL,Totaal,w5,531.0,False
+2026-09,category,T,region,VL,Totaal,total,35990.0,False
+2026-09,category,T,region,BR,Samenwonenden,w1_IS,543.0,False
+2026-09,category,T,region,BR,Samenwonenden,w1_UI,537.0,False
+2026-09,category,T,region,BR,Samenwonenden,w2,2546.0,False
+2026-09,category,T,region,BR,Samenwonenden,w3,3945.0,False
+2026-09,category,T,region,BR,Samenwonenden,w4,1982.0,False
+2026-09,category,T,region,BR,Samenwonenden,w5,118.0,False
+2026-09,category,T,region,BR,Samenwonenden,total,9671.0,False
+2026-09,category,T,region,BR,Gezinshoofden,w1_IS,267.0,False
+2026-09,category,T,region,BR,Gezinshoofden,w1_UI,1240.0,False
+2026-09,category,T,region,BR,Gezinshoofden,w2,4673.0,False
+2026-09,category,T,region,BR,Gezinshoofden,w3,3852.0,False
+2026-09,category,T,region,BR,Gezinshoofden,w4,1659.0,False
+2026-09,category,T,region,BR,Gezinshoofden,w5,61.0,False
+2026-09,category,T,region,BR,Gezinshoofden,total,11752.0,False
+2026-09,category,T,region,BR,Alleenwonenden,w1_IS,493.0,False
+2026-09,category,T,region,BR,Alleenwonenden,w1_UI,1196.0,False
+2026-09,category,T,region,BR,Alleenwonenden,w2,4313.0,False
+2026-09,category,T,region,BR,Alleenwonenden,w3,4275.0,False
+2026-09,category,T,region,BR,Alleenwonenden,w4,2290.0,False
+2026-09,category,T,region,BR,Alleenwonenden,w5,84.0,False
+2026-09,category,T,region,BR,Alleenwonenden,total,12651.0,False
+2026-09,category,T,region,BR,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,T,region,BR,Niet van toepassing,w1_UI,2.0,False
+2026-09,category,T,region,BR,Niet van toepassing,w2,10.0,False
+2026-09,category,T,region,BR,Niet van toepassing,w3,11.0,False
+2026-09,category,T,region,BR,Niet van toepassing,w4,3.0,False
+2026-09,category,T,region,BR,Niet van toepassing,w5,1.0,False
+2026-09,category,T,region,BR,Niet van toepassing,total,27.0,False
+2026-09,category,T,region,BR,Totaal,w1_IS,1303.0,False
+2026-09,category,T,region,BR,Totaal,w1_UI,2975.0,False
+2026-09,category,T,region,BR,Totaal,w2,11542.0,False
+2026-09,category,T,region,BR,Totaal,w3,12083.0,False
+2026-09,category,T,region,BR,Totaal,w4,5934.0,False
+2026-09,category,T,region,BR,Totaal,w5,264.0,False
+2026-09,category,T,region,BR,Totaal,total,34101.0,False
+2026-09,category,T,region,WA,Samenwonenden,w1_IS,5631.0,False
+2026-09,category,T,region,WA,Samenwonenden,w1_UI,905.0,False
+2026-09,category,T,region,WA,Samenwonenden,w2,4681.0,False
+2026-09,category,T,region,WA,Samenwonenden,w3,7524.0,False
+2026-09,category,T,region,WA,Samenwonenden,w4,5267.0,False
+2026-09,category,T,region,WA,Samenwonenden,w5,361.0,False
+2026-09,category,T,region,WA,Samenwonenden,total,24369.0,False
+2026-09,category,T,region,WA,Gezinshoofden,w1_IS,2516.0,False
+2026-09,category,T,region,WA,Gezinshoofden,w1_UI,1528.0,False
+2026-09,category,T,region,WA,Gezinshoofden,w2,7369.0,False
+2026-09,category,T,region,WA,Gezinshoofden,w3,6656.0,False
+2026-09,category,T,region,WA,Gezinshoofden,w4,3371.0,False
+2026-09,category,T,region,WA,Gezinshoofden,w5,136.0,False
+2026-09,category,T,region,WA,Gezinshoofden,total,21576.0,False
+2026-09,category,T,region,WA,Alleenwonenden,w1_IS,2533.0,False
+2026-09,category,T,region,WA,Alleenwonenden,w1_UI,2187.0,False
+2026-09,category,T,region,WA,Alleenwonenden,w2,5843.0,False
+2026-09,category,T,region,WA,Alleenwonenden,w3,5412.0,False
+2026-09,category,T,region,WA,Alleenwonenden,w4,4326.0,False
+2026-09,category,T,region,WA,Alleenwonenden,w5,162.0,False
+2026-09,category,T,region,WA,Alleenwonenden,total,20463.0,False
+2026-09,category,T,region,WA,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,T,region,WA,Niet van toepassing,w1_UI,7.0,False
+2026-09,category,T,region,WA,Niet van toepassing,w2,21.0,False
+2026-09,category,T,region,WA,Niet van toepassing,w3,3.0,False
+2026-09,category,T,region,WA,Niet van toepassing,w4,2.0,False
+2026-09,category,T,region,WA,Niet van toepassing,w5,0.0,False
+2026-09,category,T,region,WA,Niet van toepassing,total,33.0,False
+2026-09,category,T,region,WA,Totaal,w1_IS,10680.0,False
+2026-09,category,T,region,WA,Totaal,w1_UI,4627.0,False
+2026-09,category,T,region,WA,Totaal,w2,17914.0,False
+2026-09,category,T,region,WA,Totaal,w3,19595.0,False
+2026-09,category,T,region,WA,Totaal,w4,12966.0,False
+2026-09,category,T,region,WA,Totaal,w5,659.0,False
+2026-09,category,T,region,WA,Totaal,total,66441.0,False
+2026-09,category,T,region,DG,Samenwonenden,w1_IS,32.0,False
+2026-09,category,T,region,DG,Samenwonenden,w1_UI,2.0,False
+2026-09,category,T,region,DG,Samenwonenden,w2,28.0,False
+2026-09,category,T,region,DG,Samenwonenden,w3,56.0,False
+2026-09,category,T,region,DG,Samenwonenden,w4,69.0,False
+2026-09,category,T,region,DG,Samenwonenden,w5,4.0,False
+2026-09,category,T,region,DG,Samenwonenden,total,191.0,False
+2026-09,category,T,region,DG,Gezinshoofden,w1_IS,15.0,False
+2026-09,category,T,region,DG,Gezinshoofden,w1_UI,7.0,False
+2026-09,category,T,region,DG,Gezinshoofden,w2,63.0,False
+2026-09,category,T,region,DG,Gezinshoofden,w3,69.0,False
+2026-09,category,T,region,DG,Gezinshoofden,w4,45.0,False
+2026-09,category,T,region,DG,Gezinshoofden,w5,1.0,False
+2026-09,category,T,region,DG,Gezinshoofden,total,200.0,False
+2026-09,category,T,region,DG,Alleenwonenden,w1_IS,14.0,False
+2026-09,category,T,region,DG,Alleenwonenden,w1_UI,17.0,False
+2026-09,category,T,region,DG,Alleenwonenden,w2,60.0,False
+2026-09,category,T,region,DG,Alleenwonenden,w3,53.0,False
+2026-09,category,T,region,DG,Alleenwonenden,w4,63.0,False
+2026-09,category,T,region,DG,Alleenwonenden,w5,0.0,False
+2026-09,category,T,region,DG,Alleenwonenden,total,207.0,False
+2026-09,category,T,region,DG,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,T,region,DG,Niet van toepassing,w1_UI,0.0,False
+2026-09,category,T,region,DG,Niet van toepassing,w2,0.0,False
+2026-09,category,T,region,DG,Niet van toepassing,w3,0.0,False
+2026-09,category,T,region,DG,Niet van toepassing,w4,0.0,False
+2026-09,category,T,region,DG,Niet van toepassing,w5,0.0,False
+2026-09,category,T,region,DG,Niet van toepassing,total,0.0,False
+2026-09,category,T,region,DG,Totaal,w1_IS,61.0,False
+2026-09,category,T,region,DG,Totaal,w1_UI,26.0,False
+2026-09,category,T,region,DG,Totaal,w2,151.0,False
+2026-09,category,T,region,DG,Totaal,w3,178.0,False
+2026-09,category,T,region,DG,Totaal,w4,177.0,False
+2026-09,category,T,region,DG,Totaal,w5,5.0,False
+2026-09,category,T,region,DG,Totaal,total,598.0,False
+2026-09,category,T,region,BE,Samenwonenden,w1_IS,7487.0,False
+2026-09,category,T,region,BE,Samenwonenden,w1_UI,1883.0,False
+2026-09,category,T,region,BE,Samenwonenden,w2,9831.0,False
+2026-09,category,T,region,BE,Samenwonenden,w3,17368.0,False
+2026-09,category,T,region,BE,Samenwonenden,w4,12119.0,False
+2026-09,category,T,region,BE,Samenwonenden,w5,819.0,False
+2026-09,category,T,region,BE,Samenwonenden,total,49507.0,False
+2026-09,category,T,region,BE,Gezinshoofden,w1_IS,3093.0,False
+2026-09,category,T,region,BE,Gezinshoofden,w1_UI,3132.0,False
+2026-09,category,T,region,BE,Gezinshoofden,w2,14763.0,False
+2026-09,category,T,region,BE,Gezinshoofden,w3,14441.0,False
+2026-09,category,T,region,BE,Gezinshoofden,w4,7250.0,False
+2026-09,category,T,region,BE,Gezinshoofden,w5,290.0,False
+2026-09,category,T,region,BE,Gezinshoofden,total,42969.0,False
+2026-09,category,T,region,BE,Alleenwonenden,w1_IS,3396.0,False
+2026-09,category,T,region,BE,Alleenwonenden,w1_UI,4158.0,False
+2026-09,category,T,region,BE,Alleenwonenden,w2,13252.0,False
+2026-09,category,T,region,BE,Alleenwonenden,w3,13094.0,False
+2026-09,category,T,region,BE,Alleenwonenden,w4,10294.0,False
+2026-09,category,T,region,BE,Alleenwonenden,w5,348.0,False
+2026-09,category,T,region,BE,Alleenwonenden,total,44542.0,False
+2026-09,category,T,region,BE,Niet van toepassing,w1_IS,0.0,False
+2026-09,category,T,region,BE,Niet van toepassing,w1_UI,12.0,False
+2026-09,category,T,region,BE,Niet van toepassing,w2,43.0,False
+2026-09,category,T,region,BE,Niet van toepassing,w3,35.0,False
+2026-09,category,T,region,BE,Niet van toepassing,w4,20.0,False
+2026-09,category,T,region,BE,Niet van toepassing,w5,2.0,False
+2026-09,category,T,region,BE,Niet van toepassing,total,112.0,False
+2026-09,category,T,region,BE,Totaal,w1_IS,13976.0,False
+2026-09,category,T,region,BE,Totaal,w1_UI,9185.0,False
+2026-09,category,T,region,BE,Totaal,w2,37889.0,False
+2026-09,category,T,region,BE,Totaal,w3,44938.0,False
+2026-09,category,T,region,BE,Totaal,w4,29683.0,False
+2026-09,category,T,region,BE,Totaal,w5,1459.0,False
+2026-09,category,T,region,BE,Totaal,total,137130.0,False

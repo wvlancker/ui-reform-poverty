@@ -1,0 +1,7 @@
+series,wave,dest,months,observed,baseline,pre_trend_pct,excess,theta,excess_pos
+w1L,w1,work,4,941.0,874,-0.3,67,0.071,67
+w1Z,w1,sickness,4,2438.0,774,-8.7,1664,0.682,1664
+w2L,w2,work,6,26305.0,25635,-8.8,670,0.025,670
+w2Z,w2,sickness,6,21288.0,15273,-7.1,6015,0.283,6015
+w3L,w3,work,7,87241.0,87105,9.0,136,0.002,136
+w3Z,w3,sickness,7,30495.0,27998,9.2,2497,0.082,2497

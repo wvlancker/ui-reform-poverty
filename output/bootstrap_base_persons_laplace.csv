@@ -1,0 +1,10 @@
+spec,jeffn,prior,version,stat,median,p2_5,p97_5
+base,persons,laplace,v2.4,extra_poor,13137.6630859375,6004.6226,19988.209
+base,persons,laplace,v2.4,extra_gap,9977.513671875,6826.8062,13431.188
+base,persons,laplace,v2.4,extra_eur_m,187.3777067578125,128.20743,252.23772
+base,persons,laplace,v2.4,gap_pp,9.278035385339365,6.3482099,12.489589
+base,persons,laplace,v2.4,extra_poor_v,11981.53857421875,4612.5977,18842.113
+base,persons,laplace,v2.4,extra_gap_vd,9761.16015625,6572.9053,13219.858
+base,persons,laplace,v2.4,gap_pp_vdab,9.076849434638071,6.1121087,12.293075
+base,persons,laplace,v2.4,r_ne,.9553884267807007,.76705378,.99887168
+base,persons,laplace,v2.4,n_ne,14,7,22

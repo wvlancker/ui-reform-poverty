@@ -1,0 +1,7 @@
+wave,label,definition,benefit_ends,lost,leefloon,leefloon_new,refused,share_work,share_sick,months_2026,s_atrisk,s_leefloon,s_rest,s_exit
+w1,Wave 1,"Forfait, 20 years or more fully unemployed",1 Jan 2026,9185,5354,5176,1097,0.058,0.12,12,0.79796057,0.78664439,0.82554103,0.77979938
+w2,Wave 2,"Forfait, 8 to 20 years unemployed",1 Mar 2026,37889,21584,20296,4423,0.1,0.09,10,0.7488521,0.83022922,0.55595536,0.70355962
+w3,Wave 3,"Forfait, under 8 years unemployed",1 Apr 2026,44938,21054,18637,4315,0.18,0.055,9,0.62844068,0.85069005,0.27722673,0.56368274
+w4,Wave 4,Second compensation period,1 Jul 2026,29683,11293,10177,2314,0.124,0.085,6,0.60579818,0.83440172,0.39394956,0.53716362
+w5,Wave 5,"First period, under 5 years of work history","Jul 2026 - Jul 2027, staggered",1459,17,14,3,0.165,0.062,5,0.4535939,0.88121547,0.44714194,0.38449125
+IS,Inschakeling,End of the inschakelingsuitkering (one-year limit),from 1 Jan 2026,13976,5314,4789,1535,0.219,0.043,12,0.48355075,0.74442847,0.20630588,0.4100591

@@ -1,0 +1,16 @@
+# microdata never go into the repo
+data/
+*.dta
+# Stata logs can contain small cells
+output/*.log
+# reports are cited by link, not redistributed
+sources/*.pdf
+# local archive of superseded files (see _archive/README.md), kept out of the repository
+_archive/
+# one-off script that set up this repository
+setup_github.cmd
+# Office lock files
+~$*
+# working notes (project brief for Claude), not part of the public repository
+CLAUDE.md
+CLAUDE-*.md

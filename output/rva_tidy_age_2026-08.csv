@@ -1,0 +1,1261 @@
+vintage,file,sex,level,unit,breakdown,wave,n,suppressed
+2026-08,age,M,region,VL,< 20 jaar,w1_IS,10.0,False
+2026-08,age,M,region,VL,< 20 jaar,w1_UI,0.0,False
+2026-08,age,M,region,VL,< 20 jaar,w2,0.0,False
+2026-08,age,M,region,VL,< 20 jaar,w3,0.0,False
+2026-08,age,M,region,VL,< 20 jaar,w4,0.0,False
+2026-08,age,M,region,VL,< 20 jaar,w5,0.0,False
+2026-08,age,M,region,VL,< 20 jaar,total,10.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,w1_IS,684.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,w2,0.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,w3,183.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,w4,74.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,w5,27.0,False
+2026-08,age,M,region,VL,20 - < 25 jaar,total,968.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,w1_IS,316.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,w2,0.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,w3,925.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,w4,289.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,w5,33.0,False
+2026-08,age,M,region,VL,25 - < 30 jaar,total,1563.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,w1_IS,61.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,w2,94.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,w3,1392.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,w4,434.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,w5,34.0,False
+2026-08,age,M,region,VL,30 - < 35 jaar,total,2015.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,w1_IS,0.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,w2,391.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,w3,1214.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,w4,400.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,w5,18.0,False
+2026-08,age,M,region,VL,35 - < 40 jaar,total,2023.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,w1_IS,0.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,w1_UI,6.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,w2,661.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,w3,993.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,w4,454.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,w5,26.0,False
+2026-08,age,M,region,VL,40 - < 45 jaar,total,2140.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,w1_IS,0.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,w1_UI,57.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,w2,868.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,w3,853.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,w4,553.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,w5,18.0,False
+2026-08,age,M,region,VL,45 - < 50 jaar,total,2349.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,w1_IS,0.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,w1_UI,141.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,w2,932.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,w3,712.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,w4,656.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,w5,15.0,False
+2026-08,age,M,region,VL,50 - < 55 jaar,total,2456.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,w1_UI,280.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,w2,871.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,w3,403.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,w4,1134.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,w5,16.0,False
+2026-08,age,M,region,VL,55 - < 60 jaar,total,2704.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,w1_UI,288.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,w2,649.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,w3,90.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,w4,1441.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,w5,17.0,False
+2026-08,age,M,region,VL,60 - < 65 jaar,total,2485.0,False
+2026-08,age,M,region,VL,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,M,region,VL,65 jaar en meer,w1_UI,75.0,False
+2026-08,age,M,region,VL,65 jaar en meer,w2,140.0,False
+2026-08,age,M,region,VL,65 jaar en meer,w3,10.0,False
+2026-08,age,M,region,VL,65 jaar en meer,w4,316.0,False
+2026-08,age,M,region,VL,65 jaar en meer,w5,2.0,False
+2026-08,age,M,region,VL,65 jaar en meer,total,543.0,False
+2026-08,age,M,region,VL,Totaal,w1_IS,1071.0,False
+2026-08,age,M,region,VL,Totaal,w1_UI,847.0,False
+2026-08,age,M,region,VL,Totaal,w2,4606.0,False
+2026-08,age,M,region,VL,Totaal,w3,6775.0,False
+2026-08,age,M,region,VL,Totaal,w4,5751.0,False
+2026-08,age,M,region,VL,Totaal,w5,206.0,False
+2026-08,age,M,region,VL,Totaal,total,19256.0,False
+2026-08,age,M,region,BR,< 20 jaar,w1_IS,0.0,False
+2026-08,age,M,region,BR,< 20 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BR,< 20 jaar,w2,0.0,False
+2026-08,age,M,region,BR,< 20 jaar,w3,0.0,False
+2026-08,age,M,region,BR,< 20 jaar,w4,0.0,False
+2026-08,age,M,region,BR,< 20 jaar,w5,0.0,False
+2026-08,age,M,region,BR,< 20 jaar,total,0.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,w1_IS,228.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,w2,0.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,w3,99.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,w4,50.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,w5,9.0,False
+2026-08,age,M,region,BR,20 - < 25 jaar,total,386.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,w1_IS,278.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,w2,0.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,w3,871.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,w4,205.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,w5,29.0,False
+2026-08,age,M,region,BR,25 - < 30 jaar,total,1383.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,w1_IS,117.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,w2,123.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,w3,1442.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,w4,326.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,w5,18.0,False
+2026-08,age,M,region,BR,30 - < 35 jaar,total,2026.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,w1_IS,5.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,w2,534.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,w3,1199.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,w4,295.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,w5,12.0,False
+2026-08,age,M,region,BR,35 - < 40 jaar,total,2045.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,w1_IS,0.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,w1_UI,5.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,w2,919.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,w3,896.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,w4,297.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,w5,6.0,False
+2026-08,age,M,region,BR,40 - < 45 jaar,total,2123.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,w1_IS,0.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,w1_UI,123.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,w2,1288.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,w3,756.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,w4,308.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,w5,8.0,False
+2026-08,age,M,region,BR,45 - < 50 jaar,total,2483.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,w1_IS,1.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,w1_UI,347.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,w2,1362.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,w3,636.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,w4,310.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,w5,6.0,False
+2026-08,age,M,region,BR,50 - < 55 jaar,total,2662.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,w1_UI,519.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,w2,1286.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,w3,401.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,w4,516.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,w5,5.0,False
+2026-08,age,M,region,BR,55 - < 60 jaar,total,2727.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,w1_UI,589.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,w2,1040.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,w3,89.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,w4,913.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,w5,10.0,False
+2026-08,age,M,region,BR,60 - < 65 jaar,total,2641.0,False
+2026-08,age,M,region,BR,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,M,region,BR,65 jaar en meer,w1_UI,123.0,False
+2026-08,age,M,region,BR,65 jaar en meer,w2,150.0,False
+2026-08,age,M,region,BR,65 jaar en meer,w3,5.0,False
+2026-08,age,M,region,BR,65 jaar en meer,w4,243.0,False
+2026-08,age,M,region,BR,65 jaar en meer,w5,1.0,False
+2026-08,age,M,region,BR,65 jaar en meer,total,522.0,False
+2026-08,age,M,region,BR,Totaal,w1_IS,629.0,False
+2026-08,age,M,region,BR,Totaal,w1_UI,1706.0,False
+2026-08,age,M,region,BR,Totaal,w2,6702.0,False
+2026-08,age,M,region,BR,Totaal,w3,6394.0,False
+2026-08,age,M,region,BR,Totaal,w4,3463.0,False
+2026-08,age,M,region,BR,Totaal,w5,104.0,False
+2026-08,age,M,region,BR,Totaal,total,18998.0,False
+2026-08,age,M,region,WA,< 20 jaar,w1_IS,25.0,False
+2026-08,age,M,region,WA,< 20 jaar,w1_UI,0.0,False
+2026-08,age,M,region,WA,< 20 jaar,w2,0.0,False
+2026-08,age,M,region,WA,< 20 jaar,w3,0.0,False
+2026-08,age,M,region,WA,< 20 jaar,w4,0.0,False
+2026-08,age,M,region,WA,< 20 jaar,w5,0.0,False
+2026-08,age,M,region,WA,< 20 jaar,total,25.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,w1_IS,2534.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,w2,0.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,w3,270.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,w4,125.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,w5,37.0,False
+2026-08,age,M,region,WA,20 - < 25 jaar,total,2966.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,w1_IS,1984.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,w2,0.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,w3,1811.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,w4,480.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,w5,48.0,False
+2026-08,age,M,region,WA,25 - < 30 jaar,total,4323.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,w1_IS,590.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,w2,303.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,w3,2700.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,w4,611.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,w5,47.0,False
+2026-08,age,M,region,WA,30 - < 35 jaar,total,4251.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,w1_IS,36.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,w2,1397.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,w3,2149.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,w4,676.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,w5,34.0,False
+2026-08,age,M,region,WA,35 - < 40 jaar,total,4292.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,w1_IS,8.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,w1_UI,33.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,w2,2165.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,w3,1373.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,w4,738.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,w5,19.0,False
+2026-08,age,M,region,WA,40 - < 45 jaar,total,4336.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,w1_IS,2.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,w1_UI,279.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,w2,2065.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,w3,1028.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,w4,692.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,w5,12.0,False
+2026-08,age,M,region,WA,45 - < 50 jaar,total,4078.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,w1_IS,4.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,w1_UI,633.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,w2,1955.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,w3,789.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,w4,781.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,w5,10.0,False
+2026-08,age,M,region,WA,50 - < 55 jaar,total,4172.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,w1_IS,2.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,w1_UI,823.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,w2,1389.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,w3,418.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,w4,1246.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,w5,14.0,False
+2026-08,age,M,region,WA,55 - < 60 jaar,total,3892.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,w1_IS,1.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,w1_UI,796.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,w2,890.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,w3,92.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,w4,1545.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,w5,15.0,False
+2026-08,age,M,region,WA,60 - < 65 jaar,total,3339.0,False
+2026-08,age,M,region,WA,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,M,region,WA,65 jaar en meer,w1_UI,132.0,False
+2026-08,age,M,region,WA,65 jaar en meer,w2,131.0,False
+2026-08,age,M,region,WA,65 jaar en meer,w3,6.0,False
+2026-08,age,M,region,WA,65 jaar en meer,w4,272.0,False
+2026-08,age,M,region,WA,65 jaar en meer,w5,3.0,False
+2026-08,age,M,region,WA,65 jaar en meer,total,544.0,False
+2026-08,age,M,region,WA,Totaal,w1_IS,5186.0,False
+2026-08,age,M,region,WA,Totaal,w1_UI,2696.0,False
+2026-08,age,M,region,WA,Totaal,w2,10295.0,False
+2026-08,age,M,region,WA,Totaal,w3,10636.0,False
+2026-08,age,M,region,WA,Totaal,w4,7166.0,False
+2026-08,age,M,region,WA,Totaal,w5,239.0,False
+2026-08,age,M,region,WA,Totaal,total,36218.0,False
+2026-08,age,M,region,DG,< 20 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,< 20 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,< 20 jaar,w2,0.0,False
+2026-08,age,M,region,DG,< 20 jaar,w3,0.0,False
+2026-08,age,M,region,DG,< 20 jaar,w4,0.0,False
+2026-08,age,M,region,DG,< 20 jaar,w5,0.0,False
+2026-08,age,M,region,DG,< 20 jaar,total,0.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,w1_IS,12.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,w2,0.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,w3,2.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,w4,1.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,w5,0.0,False
+2026-08,age,M,region,DG,20 - < 25 jaar,total,15.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,w1_IS,5.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,w2,0.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,w3,11.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,w4,6.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,w5,0.0,False
+2026-08,age,M,region,DG,25 - < 30 jaar,total,22.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,w1_IS,1.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,w2,2.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,w3,33.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,w4,3.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,w5,0.0,False
+2026-08,age,M,region,DG,30 - < 35 jaar,total,39.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,w2,8.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,w3,17.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,w4,5.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,w5,1.0,False
+2026-08,age,M,region,DG,35 - < 40 jaar,total,31.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,w2,7.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,w3,5.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,w4,8.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,w5,0.0,False
+2026-08,age,M,region,DG,40 - < 45 jaar,total,20.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,w1_UI,0.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,w2,16.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,w3,17.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,w4,11.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,w5,0.0,False
+2026-08,age,M,region,DG,45 - < 50 jaar,total,44.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,w1_UI,4.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,w2,18.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,w3,15.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,w4,6.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,w5,0.0,False
+2026-08,age,M,region,DG,50 - < 55 jaar,total,43.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,w1_UI,4.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,w2,17.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,w3,1.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,w4,12.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,w5,0.0,False
+2026-08,age,M,region,DG,55 - < 60 jaar,total,34.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,w1_UI,7.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,w2,17.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,w3,2.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,w4,27.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,w5,0.0,False
+2026-08,age,M,region,DG,60 - < 65 jaar,total,53.0,False
+2026-08,age,M,region,DG,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,M,region,DG,65 jaar en meer,w1_UI,2.0,False
+2026-08,age,M,region,DG,65 jaar en meer,w2,1.0,False
+2026-08,age,M,region,DG,65 jaar en meer,w3,0.0,False
+2026-08,age,M,region,DG,65 jaar en meer,w4,11.0,False
+2026-08,age,M,region,DG,65 jaar en meer,w5,0.0,False
+2026-08,age,M,region,DG,65 jaar en meer,total,14.0,False
+2026-08,age,M,region,DG,Totaal,w1_IS,18.0,False
+2026-08,age,M,region,DG,Totaal,w1_UI,17.0,False
+2026-08,age,M,region,DG,Totaal,w2,86.0,False
+2026-08,age,M,region,DG,Totaal,w3,103.0,False
+2026-08,age,M,region,DG,Totaal,w4,90.0,False
+2026-08,age,M,region,DG,Totaal,w5,1.0,False
+2026-08,age,M,region,DG,Totaal,total,315.0,False
+2026-08,age,M,region,BE,< 20 jaar,w1_IS,35.0,False
+2026-08,age,M,region,BE,< 20 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BE,< 20 jaar,w2,0.0,False
+2026-08,age,M,region,BE,< 20 jaar,w3,0.0,False
+2026-08,age,M,region,BE,< 20 jaar,w4,0.0,False
+2026-08,age,M,region,BE,< 20 jaar,w5,0.0,False
+2026-08,age,M,region,BE,< 20 jaar,total,35.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,w1_IS,3458.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,w2,0.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,w3,554.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,w4,250.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,w5,73.0,False
+2026-08,age,M,region,BE,20 - < 25 jaar,total,4335.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,w1_IS,2583.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,w2,0.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,w3,3618.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,w4,980.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,w5,110.0,False
+2026-08,age,M,region,BE,25 - < 30 jaar,total,7291.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,w1_IS,769.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,w2,522.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,w3,5567.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,w4,1374.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,w5,99.0,False
+2026-08,age,M,region,BE,30 - < 35 jaar,total,8331.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,w1_IS,41.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,w2,2330.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,w3,4579.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,w4,1376.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,w5,65.0,False
+2026-08,age,M,region,BE,35 - < 40 jaar,total,8391.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,w1_IS,8.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,w1_UI,44.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,w2,3752.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,w3,3267.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,w4,1497.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,w5,51.0,False
+2026-08,age,M,region,BE,40 - < 45 jaar,total,8619.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,w1_IS,2.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,w1_UI,459.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,w2,4237.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,w3,2654.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,w4,1564.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,w5,38.0,False
+2026-08,age,M,region,BE,45 - < 50 jaar,total,8954.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,w1_IS,5.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,w1_UI,1125.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,w2,4267.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,w3,2152.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,w4,1753.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,w5,31.0,False
+2026-08,age,M,region,BE,50 - < 55 jaar,total,9333.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,w1_IS,2.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,w1_UI,1626.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,w2,3563.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,w3,1223.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,w4,2908.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,w5,35.0,False
+2026-08,age,M,region,BE,55 - < 60 jaar,total,9357.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,w1_IS,1.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,w1_UI,1680.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,w2,2596.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,w3,273.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,w4,3926.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,w5,42.0,False
+2026-08,age,M,region,BE,60 - < 65 jaar,total,8518.0,False
+2026-08,age,M,region,BE,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,M,region,BE,65 jaar en meer,w1_UI,332.0,False
+2026-08,age,M,region,BE,65 jaar en meer,w2,422.0,False
+2026-08,age,M,region,BE,65 jaar en meer,w3,21.0,False
+2026-08,age,M,region,BE,65 jaar en meer,w4,842.0,False
+2026-08,age,M,region,BE,65 jaar en meer,w5,6.0,False
+2026-08,age,M,region,BE,65 jaar en meer,total,1623.0,False
+2026-08,age,M,region,BE,Totaal,w1_IS,6904.0,False
+2026-08,age,M,region,BE,Totaal,w1_UI,5266.0,False
+2026-08,age,M,region,BE,Totaal,w2,21689.0,False
+2026-08,age,M,region,BE,Totaal,w3,23908.0,False
+2026-08,age,M,region,BE,Totaal,w4,16470.0,False
+2026-08,age,M,region,BE,Totaal,w5,550.0,False
+2026-08,age,M,region,BE,Totaal,total,74787.0,False
+2026-08,age,V,region,VL,< 20 jaar,w1_IS,6.0,False
+2026-08,age,V,region,VL,< 20 jaar,w1_UI,0.0,False
+2026-08,age,V,region,VL,< 20 jaar,w2,0.0,False
+2026-08,age,V,region,VL,< 20 jaar,w3,0.0,False
+2026-08,age,V,region,VL,< 20 jaar,w4,0.0,False
+2026-08,age,V,region,VL,< 20 jaar,w5,0.0,False
+2026-08,age,V,region,VL,< 20 jaar,total,6.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,w1_IS,417.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,w2,0.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,w3,100.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,w4,43.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,w5,13.0,False
+2026-08,age,V,region,VL,20 - < 25 jaar,total,573.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,w1_IS,254.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,w2,1.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,w3,670.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,w4,205.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,w5,33.0,False
+2026-08,age,V,region,VL,25 - < 30 jaar,total,1163.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,w1_IS,49.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,w2,51.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,w3,1192.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,w4,285.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,w5,34.0,False
+2026-08,age,V,region,VL,30 - < 35 jaar,total,1611.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,w1_IS,6.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,w2,281.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,w3,1312.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,w4,364.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,w5,22.0,False
+2026-08,age,V,region,VL,35 - < 40 jaar,total,1985.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,w1_IS,3.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,w1_UI,2.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,w2,553.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,w3,977.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,w4,362.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,w5,28.0,False
+2026-08,age,V,region,VL,40 - < 45 jaar,total,1925.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,w1_IS,4.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,w1_UI,34.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,w2,659.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,w3,756.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,w4,400.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,w5,16.0,False
+2026-08,age,V,region,VL,45 - < 50 jaar,total,1869.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,w1_IS,3.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,w1_UI,124.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,w2,667.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,w3,533.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,w4,500.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,w5,11.0,False
+2026-08,age,V,region,VL,50 - < 55 jaar,total,1838.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,w1_IS,1.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,w1_UI,244.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,w2,677.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,w3,315.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,w4,811.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,w5,12.0,False
+2026-08,age,V,region,VL,55 - < 60 jaar,total,2060.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,w1_IS,1.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,w1_UI,259.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,w2,589.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,w3,116.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,w4,1272.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,w5,11.0,False
+2026-08,age,V,region,VL,60 - < 65 jaar,total,2248.0,False
+2026-08,age,V,region,VL,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,V,region,VL,65 jaar en meer,w1_UI,45.0,False
+2026-08,age,V,region,VL,65 jaar en meer,w2,142.0,False
+2026-08,age,V,region,VL,65 jaar en meer,w3,12.0,False
+2026-08,age,V,region,VL,65 jaar en meer,w4,336.0,False
+2026-08,age,V,region,VL,65 jaar en meer,w5,1.0,False
+2026-08,age,V,region,VL,65 jaar en meer,total,536.0,False
+2026-08,age,V,region,VL,Totaal,w1_IS,744.0,False
+2026-08,age,V,region,VL,Totaal,w1_UI,708.0,False
+2026-08,age,V,region,VL,Totaal,w2,3620.0,False
+2026-08,age,V,region,VL,Totaal,w3,5983.0,False
+2026-08,age,V,region,VL,Totaal,w4,4578.0,False
+2026-08,age,V,region,VL,Totaal,w5,181.0,False
+2026-08,age,V,region,VL,Totaal,total,15814.0,False
+2026-08,age,V,region,BR,< 20 jaar,w1_IS,0.0,False
+2026-08,age,V,region,BR,< 20 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BR,< 20 jaar,w2,0.0,False
+2026-08,age,V,region,BR,< 20 jaar,w3,0.0,False
+2026-08,age,V,region,BR,< 20 jaar,w4,0.0,False
+2026-08,age,V,region,BR,< 20 jaar,w5,0.0,False
+2026-08,age,V,region,BR,< 20 jaar,total,0.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,w1_IS,176.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,w2,0.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,w3,49.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,w4,25.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,w5,7.0,False
+2026-08,age,V,region,BR,20 - < 25 jaar,total,257.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,w1_IS,280.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,w2,1.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,w3,621.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,w4,170.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,w5,19.0,False
+2026-08,age,V,region,BR,25 - < 30 jaar,total,1091.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,w1_IS,124.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,w2,72.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,w3,1362.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,w4,274.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,w5,16.0,False
+2026-08,age,V,region,BR,30 - < 35 jaar,total,1848.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,w1_IS,5.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,w2,500.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,w3,1198.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,w4,249.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,w5,11.0,False
+2026-08,age,V,region,BR,35 - < 40 jaar,total,1963.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,w1_IS,0.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,w1_UI,10.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,w2,935.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,w3,851.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,w4,222.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,w5,11.0,False
+2026-08,age,V,region,BR,40 - < 45 jaar,total,2029.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,w1_IS,2.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,w1_UI,121.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,w2,1001.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,w3,613.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,w4,198.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,w5,8.0,False
+2026-08,age,V,region,BR,45 - < 50 jaar,total,1943.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,w1_IS,0.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,w1_UI,291.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,w2,839.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,w3,432.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,w4,183.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,w5,8.0,False
+2026-08,age,V,region,BR,50 - < 55 jaar,total,1753.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,w1_UI,364.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,w2,705.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,w3,240.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,w4,304.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,w5,5.0,False
+2026-08,age,V,region,BR,55 - < 60 jaar,total,1618.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,w1_UI,400.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,w2,591.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,w3,54.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,w4,578.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,w5,3.0,False
+2026-08,age,V,region,BR,60 - < 65 jaar,total,1626.0,False
+2026-08,age,V,region,BR,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,V,region,BR,65 jaar en meer,w1_UI,68.0,False
+2026-08,age,V,region,BR,65 jaar en meer,w2,95.0,False
+2026-08,age,V,region,BR,65 jaar en meer,w3,1.0,False
+2026-08,age,V,region,BR,65 jaar en meer,w4,151.0,False
+2026-08,age,V,region,BR,65 jaar en meer,w5,0.0,False
+2026-08,age,V,region,BR,65 jaar en meer,total,315.0,False
+2026-08,age,V,region,BR,Totaal,w1_IS,587.0,False
+2026-08,age,V,region,BR,Totaal,w1_UI,1254.0,False
+2026-08,age,V,region,BR,Totaal,w2,4739.0,False
+2026-08,age,V,region,BR,Totaal,w3,5421.0,False
+2026-08,age,V,region,BR,Totaal,w4,2354.0,False
+2026-08,age,V,region,BR,Totaal,w5,88.0,False
+2026-08,age,V,region,BR,Totaal,total,14443.0,False
+2026-08,age,V,region,WA,< 20 jaar,w1_IS,12.0,False
+2026-08,age,V,region,WA,< 20 jaar,w1_UI,0.0,False
+2026-08,age,V,region,WA,< 20 jaar,w2,0.0,False
+2026-08,age,V,region,WA,< 20 jaar,w3,0.0,False
+2026-08,age,V,region,WA,< 20 jaar,w4,0.0,False
+2026-08,age,V,region,WA,< 20 jaar,w5,0.0,False
+2026-08,age,V,region,WA,< 20 jaar,total,12.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,w1_IS,1844.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,w2,1.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,w3,170.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,w4,56.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,w5,18.0,False
+2026-08,age,V,region,WA,20 - < 25 jaar,total,2089.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,w1_IS,1743.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,w2,2.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,w3,1271.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,w4,347.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,w5,54.0,False
+2026-08,age,V,region,WA,25 - < 30 jaar,total,3417.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,w1_IS,726.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,w2,186.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,w3,2164.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,w4,474.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,w5,41.0,False
+2026-08,age,V,region,WA,30 - < 35 jaar,total,3591.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,w1_IS,68.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,w2,941.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,w3,1897.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,w4,511.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,w5,28.0,False
+2026-08,age,V,region,WA,35 - < 40 jaar,total,3445.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,w1_IS,21.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,w1_UI,12.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,w2,1480.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,w3,1085.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,w4,513.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,w5,31.0,False
+2026-08,age,V,region,WA,40 - < 45 jaar,total,3142.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,w1_IS,16.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,w1_UI,115.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,w2,1466.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,w3,716.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,w4,460.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,w5,14.0,False
+2026-08,age,V,region,WA,45 - < 50 jaar,total,2787.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,w1_IS,18.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,w1_UI,436.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,w2,1272.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,w3,553.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,w4,495.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,w5,8.0,False
+2026-08,age,V,region,WA,50 - < 55 jaar,total,2782.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,w1_IS,11.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,w1_UI,590.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,w2,968.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,w3,251.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,w4,880.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,w5,16.0,False
+2026-08,age,V,region,WA,55 - < 60 jaar,total,2716.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,w1_IS,4.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,w1_UI,641.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,w2,811.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,w3,66.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,w4,1362.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,w5,11.0,False
+2026-08,age,V,region,WA,60 - < 65 jaar,total,2895.0,False
+2026-08,age,V,region,WA,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,V,region,WA,65 jaar en meer,w1_UI,99.0,False
+2026-08,age,V,region,WA,65 jaar en meer,w2,133.0,False
+2026-08,age,V,region,WA,65 jaar en meer,w3,4.0,False
+2026-08,age,V,region,WA,65 jaar en meer,w4,307.0,False
+2026-08,age,V,region,WA,65 jaar en meer,w5,1.0,False
+2026-08,age,V,region,WA,65 jaar en meer,total,544.0,False
+2026-08,age,V,region,WA,Totaal,w1_IS,4463.0,False
+2026-08,age,V,region,WA,Totaal,w1_UI,1893.0,False
+2026-08,age,V,region,WA,Totaal,w2,7260.0,False
+2026-08,age,V,region,WA,Totaal,w3,8177.0,False
+2026-08,age,V,region,WA,Totaal,w4,5405.0,False
+2026-08,age,V,region,WA,Totaal,w5,222.0,False
+2026-08,age,V,region,WA,Totaal,total,27420.0,False
+2026-08,age,V,region,DG,< 20 jaar,w1_IS,0.0,False
+2026-08,age,V,region,DG,< 20 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,< 20 jaar,w2,0.0,False
+2026-08,age,V,region,DG,< 20 jaar,w3,0.0,False
+2026-08,age,V,region,DG,< 20 jaar,w4,0.0,False
+2026-08,age,V,region,DG,< 20 jaar,w5,0.0,False
+2026-08,age,V,region,DG,< 20 jaar,total,0.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,w1_IS,11.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,w2,0.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,w3,1.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,w4,1.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,w5,0.0,False
+2026-08,age,V,region,DG,20 - < 25 jaar,total,13.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,w1_IS,13.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,w2,0.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,w3,6.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,w4,5.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,w5,2.0,False
+2026-08,age,V,region,DG,25 - < 30 jaar,total,26.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,w1_IS,10.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,w2,0.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,w3,21.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,w4,6.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,w5,1.0,False
+2026-08,age,V,region,DG,30 - < 35 jaar,total,38.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,w1_IS,0.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,w2,4.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,w3,14.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,w4,6.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,w5,0.0,False
+2026-08,age,V,region,DG,35 - < 40 jaar,total,24.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,w1_IS,1.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,w2,11.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,w3,13.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,w4,6.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,w5,0.0,False
+2026-08,age,V,region,DG,40 - < 45 jaar,total,31.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,w1_IS,0.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,w2,8.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,w3,10.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,w4,7.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,w5,1.0,False
+2026-08,age,V,region,DG,45 - < 50 jaar,total,26.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,w1_IS,0.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,w1_UI,0.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,w2,15.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,w3,4.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,w4,5.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,w5,0.0,False
+2026-08,age,V,region,DG,50 - < 55 jaar,total,24.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,w1_UI,3.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,w2,11.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,w3,2.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,w4,9.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,w5,0.0,False
+2026-08,age,V,region,DG,55 - < 60 jaar,total,25.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,w1_UI,4.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,w2,11.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,w3,3.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,w4,28.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,w5,0.0,False
+2026-08,age,V,region,DG,60 - < 65 jaar,total,46.0,False
+2026-08,age,V,region,DG,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,V,region,DG,65 jaar en meer,w1_UI,2.0,False
+2026-08,age,V,region,DG,65 jaar en meer,w2,2.0,False
+2026-08,age,V,region,DG,65 jaar en meer,w3,0.0,False
+2026-08,age,V,region,DG,65 jaar en meer,w4,9.0,False
+2026-08,age,V,region,DG,65 jaar en meer,w5,0.0,False
+2026-08,age,V,region,DG,65 jaar en meer,total,13.0,False
+2026-08,age,V,region,DG,Totaal,w1_IS,35.0,False
+2026-08,age,V,region,DG,Totaal,w1_UI,9.0,False
+2026-08,age,V,region,DG,Totaal,w2,62.0,False
+2026-08,age,V,region,DG,Totaal,w3,74.0,False
+2026-08,age,V,region,DG,Totaal,w4,82.0,False
+2026-08,age,V,region,DG,Totaal,w5,4.0,False
+2026-08,age,V,region,DG,Totaal,total,266.0,False
+2026-08,age,V,region,BE,< 20 jaar,w1_IS,18.0,False
+2026-08,age,V,region,BE,< 20 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BE,< 20 jaar,w2,0.0,False
+2026-08,age,V,region,BE,< 20 jaar,w3,0.0,False
+2026-08,age,V,region,BE,< 20 jaar,w4,0.0,False
+2026-08,age,V,region,BE,< 20 jaar,w5,0.0,False
+2026-08,age,V,region,BE,< 20 jaar,total,18.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,w1_IS,2448.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,w2,1.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,w3,320.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,w4,125.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,w5,38.0,False
+2026-08,age,V,region,BE,20 - < 25 jaar,total,2932.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,w1_IS,2290.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,w2,4.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,w3,2568.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,w4,727.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,w5,108.0,False
+2026-08,age,V,region,BE,25 - < 30 jaar,total,5697.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,w1_IS,909.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,w2,309.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,w3,4739.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,w4,1039.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,w5,92.0,False
+2026-08,age,V,region,BE,30 - < 35 jaar,total,7088.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,w1_IS,79.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,w2,1726.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,w3,4421.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,w4,1130.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,w5,61.0,False
+2026-08,age,V,region,BE,35 - < 40 jaar,total,7417.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,w1_IS,25.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,w1_UI,24.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,w2,2979.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,w3,2926.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,w4,1103.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,w5,70.0,False
+2026-08,age,V,region,BE,40 - < 45 jaar,total,7127.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,w1_IS,22.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,w1_UI,270.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,w2,3134.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,w3,2095.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,w4,1065.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,w5,39.0,False
+2026-08,age,V,region,BE,45 - < 50 jaar,total,6625.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,w1_IS,21.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,w1_UI,851.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,w2,2793.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,w3,1522.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,w4,1183.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,w5,27.0,False
+2026-08,age,V,region,BE,50 - < 55 jaar,total,6397.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,w1_IS,12.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,w1_UI,1201.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,w2,2361.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,w3,808.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,w4,2004.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,w5,33.0,False
+2026-08,age,V,region,BE,55 - < 60 jaar,total,6419.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,w1_IS,5.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,w1_UI,1304.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,w2,2002.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,w3,239.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,w4,3240.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,w5,25.0,False
+2026-08,age,V,region,BE,60 - < 65 jaar,total,6815.0,False
+2026-08,age,V,region,BE,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,V,region,BE,65 jaar en meer,w1_UI,214.0,False
+2026-08,age,V,region,BE,65 jaar en meer,w2,372.0,False
+2026-08,age,V,region,BE,65 jaar en meer,w3,17.0,False
+2026-08,age,V,region,BE,65 jaar en meer,w4,803.0,False
+2026-08,age,V,region,BE,65 jaar en meer,w5,2.0,False
+2026-08,age,V,region,BE,65 jaar en meer,total,1408.0,False
+2026-08,age,V,region,BE,Totaal,w1_IS,5829.0,False
+2026-08,age,V,region,BE,Totaal,w1_UI,3864.0,False
+2026-08,age,V,region,BE,Totaal,w2,15681.0,False
+2026-08,age,V,region,BE,Totaal,w3,19655.0,False
+2026-08,age,V,region,BE,Totaal,w4,12419.0,False
+2026-08,age,V,region,BE,Totaal,w5,495.0,False
+2026-08,age,V,region,BE,Totaal,total,57943.0,False
+2026-08,age,T,region,VL,< 20 jaar,w1_IS,16.0,False
+2026-08,age,T,region,VL,< 20 jaar,w1_UI,0.0,False
+2026-08,age,T,region,VL,< 20 jaar,w2,0.0,False
+2026-08,age,T,region,VL,< 20 jaar,w3,0.0,False
+2026-08,age,T,region,VL,< 20 jaar,w4,0.0,False
+2026-08,age,T,region,VL,< 20 jaar,w5,0.0,False
+2026-08,age,T,region,VL,< 20 jaar,total,16.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,w1_IS,1101.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,w2,0.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,w3,283.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,w4,117.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,w5,40.0,False
+2026-08,age,T,region,VL,20 - < 25 jaar,total,1541.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,w1_IS,570.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,w2,1.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,w3,1595.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,w4,494.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,w5,66.0,False
+2026-08,age,T,region,VL,25 - < 30 jaar,total,2726.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,w1_IS,110.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,w2,145.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,w3,2584.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,w4,719.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,w5,68.0,False
+2026-08,age,T,region,VL,30 - < 35 jaar,total,3626.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,w1_IS,6.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,w2,672.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,w3,2526.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,w4,764.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,w5,40.0,False
+2026-08,age,T,region,VL,35 - < 40 jaar,total,4008.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,w1_IS,3.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,w1_UI,8.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,w2,1214.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,w3,1970.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,w4,816.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,w5,54.0,False
+2026-08,age,T,region,VL,40 - < 45 jaar,total,4065.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,w1_IS,4.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,w1_UI,91.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,w2,1527.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,w3,1609.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,w4,953.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,w5,34.0,False
+2026-08,age,T,region,VL,45 - < 50 jaar,total,4218.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,w1_IS,3.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,w1_UI,265.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,w2,1599.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,w3,1245.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,w4,1156.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,w5,26.0,False
+2026-08,age,T,region,VL,50 - < 55 jaar,total,4294.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,w1_IS,1.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,w1_UI,524.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,w2,1548.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,w3,718.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,w4,1945.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,w5,28.0,False
+2026-08,age,T,region,VL,55 - < 60 jaar,total,4764.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,w1_IS,1.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,w1_UI,547.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,w2,1238.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,w3,206.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,w4,2713.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,w5,28.0,False
+2026-08,age,T,region,VL,60 - < 65 jaar,total,4733.0,False
+2026-08,age,T,region,VL,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,T,region,VL,65 jaar en meer,w1_UI,120.0,False
+2026-08,age,T,region,VL,65 jaar en meer,w2,282.0,False
+2026-08,age,T,region,VL,65 jaar en meer,w3,22.0,False
+2026-08,age,T,region,VL,65 jaar en meer,w4,652.0,False
+2026-08,age,T,region,VL,65 jaar en meer,w5,3.0,False
+2026-08,age,T,region,VL,65 jaar en meer,total,1079.0,False
+2026-08,age,T,region,VL,Totaal,w1_IS,1815.0,False
+2026-08,age,T,region,VL,Totaal,w1_UI,1555.0,False
+2026-08,age,T,region,VL,Totaal,w2,8226.0,False
+2026-08,age,T,region,VL,Totaal,w3,12758.0,False
+2026-08,age,T,region,VL,Totaal,w4,10329.0,False
+2026-08,age,T,region,VL,Totaal,w5,387.0,False
+2026-08,age,T,region,VL,Totaal,total,35070.0,False
+2026-08,age,T,region,BR,< 20 jaar,w1_IS,0.0,False
+2026-08,age,T,region,BR,< 20 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BR,< 20 jaar,w2,0.0,False
+2026-08,age,T,region,BR,< 20 jaar,w3,0.0,False
+2026-08,age,T,region,BR,< 20 jaar,w4,0.0,False
+2026-08,age,T,region,BR,< 20 jaar,w5,0.0,False
+2026-08,age,T,region,BR,< 20 jaar,total,0.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,w1_IS,404.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,w2,0.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,w3,148.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,w4,75.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,w5,16.0,False
+2026-08,age,T,region,BR,20 - < 25 jaar,total,643.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,w1_IS,558.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,w2,1.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,w3,1492.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,w4,375.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,w5,48.0,False
+2026-08,age,T,region,BR,25 - < 30 jaar,total,2474.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,w1_IS,241.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,w2,195.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,w3,2804.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,w4,600.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,w5,34.0,False
+2026-08,age,T,region,BR,30 - < 35 jaar,total,3874.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,w1_IS,10.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,w2,1034.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,w3,2397.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,w4,544.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,w5,23.0,False
+2026-08,age,T,region,BR,35 - < 40 jaar,total,4008.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,w1_IS,0.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,w1_UI,15.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,w2,1854.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,w3,1747.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,w4,519.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,w5,17.0,False
+2026-08,age,T,region,BR,40 - < 45 jaar,total,4152.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,w1_IS,2.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,w1_UI,244.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,w2,2289.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,w3,1369.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,w4,506.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,w5,16.0,False
+2026-08,age,T,region,BR,45 - < 50 jaar,total,4426.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,w1_IS,1.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,w1_UI,638.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,w2,2201.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,w3,1068.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,w4,493.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,w5,14.0,False
+2026-08,age,T,region,BR,50 - < 55 jaar,total,4415.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,w1_UI,883.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,w2,1991.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,w3,641.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,w4,820.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,w5,10.0,False
+2026-08,age,T,region,BR,55 - < 60 jaar,total,4345.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,w1_UI,989.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,w2,1631.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,w3,143.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,w4,1491.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,w5,13.0,False
+2026-08,age,T,region,BR,60 - < 65 jaar,total,4267.0,False
+2026-08,age,T,region,BR,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,T,region,BR,65 jaar en meer,w1_UI,191.0,False
+2026-08,age,T,region,BR,65 jaar en meer,w2,245.0,False
+2026-08,age,T,region,BR,65 jaar en meer,w3,6.0,False
+2026-08,age,T,region,BR,65 jaar en meer,w4,394.0,False
+2026-08,age,T,region,BR,65 jaar en meer,w5,1.0,False
+2026-08,age,T,region,BR,65 jaar en meer,total,837.0,False
+2026-08,age,T,region,BR,Totaal,w1_IS,1216.0,False
+2026-08,age,T,region,BR,Totaal,w1_UI,2960.0,False
+2026-08,age,T,region,BR,Totaal,w2,11441.0,False
+2026-08,age,T,region,BR,Totaal,w3,11815.0,False
+2026-08,age,T,region,BR,Totaal,w4,5817.0,False
+2026-08,age,T,region,BR,Totaal,w5,192.0,False
+2026-08,age,T,region,BR,Totaal,total,33441.0,False
+2026-08,age,T,region,WA,< 20 jaar,w1_IS,37.0,False
+2026-08,age,T,region,WA,< 20 jaar,w1_UI,0.0,False
+2026-08,age,T,region,WA,< 20 jaar,w2,0.0,False
+2026-08,age,T,region,WA,< 20 jaar,w3,0.0,False
+2026-08,age,T,region,WA,< 20 jaar,w4,0.0,False
+2026-08,age,T,region,WA,< 20 jaar,w5,0.0,False
+2026-08,age,T,region,WA,< 20 jaar,total,37.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,w1_IS,4378.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,w2,1.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,w3,440.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,w4,181.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,w5,55.0,False
+2026-08,age,T,region,WA,20 - < 25 jaar,total,5055.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,w1_IS,3727.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,w2,2.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,w3,3082.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,w4,827.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,w5,102.0,False
+2026-08,age,T,region,WA,25 - < 30 jaar,total,7740.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,w1_IS,1316.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,w2,489.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,w3,4864.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,w4,1085.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,w5,88.0,False
+2026-08,age,T,region,WA,30 - < 35 jaar,total,7842.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,w1_IS,104.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,w2,2338.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,w3,4046.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,w4,1187.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,w5,62.0,False
+2026-08,age,T,region,WA,35 - < 40 jaar,total,7737.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,w1_IS,29.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,w1_UI,45.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,w2,3645.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,w3,2458.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,w4,1251.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,w5,50.0,False
+2026-08,age,T,region,WA,40 - < 45 jaar,total,7478.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,w1_IS,18.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,w1_UI,394.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,w2,3531.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,w3,1744.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,w4,1152.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,w5,26.0,False
+2026-08,age,T,region,WA,45 - < 50 jaar,total,6865.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,w1_IS,22.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,w1_UI,1069.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,w2,3227.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,w3,1342.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,w4,1276.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,w5,18.0,False
+2026-08,age,T,region,WA,50 - < 55 jaar,total,6954.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,w1_IS,13.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,w1_UI,1413.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,w2,2357.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,w3,669.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,w4,2126.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,w5,30.0,False
+2026-08,age,T,region,WA,55 - < 60 jaar,total,6608.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,w1_IS,5.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,w1_UI,1437.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,w2,1701.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,w3,158.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,w4,2907.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,w5,26.0,False
+2026-08,age,T,region,WA,60 - < 65 jaar,total,6234.0,False
+2026-08,age,T,region,WA,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,T,region,WA,65 jaar en meer,w1_UI,231.0,False
+2026-08,age,T,region,WA,65 jaar en meer,w2,264.0,False
+2026-08,age,T,region,WA,65 jaar en meer,w3,10.0,False
+2026-08,age,T,region,WA,65 jaar en meer,w4,579.0,False
+2026-08,age,T,region,WA,65 jaar en meer,w5,4.0,False
+2026-08,age,T,region,WA,65 jaar en meer,total,1088.0,False
+2026-08,age,T,region,WA,Totaal,w1_IS,9649.0,False
+2026-08,age,T,region,WA,Totaal,w1_UI,4589.0,False
+2026-08,age,T,region,WA,Totaal,w2,17555.0,False
+2026-08,age,T,region,WA,Totaal,w3,18813.0,False
+2026-08,age,T,region,WA,Totaal,w4,12571.0,False
+2026-08,age,T,region,WA,Totaal,w5,461.0,False
+2026-08,age,T,region,WA,Totaal,total,63638.0,False
+2026-08,age,T,region,DG,< 20 jaar,w1_IS,0.0,False
+2026-08,age,T,region,DG,< 20 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,< 20 jaar,w2,0.0,False
+2026-08,age,T,region,DG,< 20 jaar,w3,0.0,False
+2026-08,age,T,region,DG,< 20 jaar,w4,0.0,False
+2026-08,age,T,region,DG,< 20 jaar,w5,0.0,False
+2026-08,age,T,region,DG,< 20 jaar,total,0.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,w1_IS,23.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,w2,0.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,w3,3.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,w4,2.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,w5,0.0,False
+2026-08,age,T,region,DG,20 - < 25 jaar,total,28.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,w1_IS,18.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,w2,0.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,w3,17.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,w4,11.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,w5,2.0,False
+2026-08,age,T,region,DG,25 - < 30 jaar,total,48.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,w1_IS,11.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,w2,2.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,w3,54.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,w4,9.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,w5,1.0,False
+2026-08,age,T,region,DG,30 - < 35 jaar,total,77.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,w1_IS,0.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,w2,12.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,w3,31.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,w4,11.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,w5,1.0,False
+2026-08,age,T,region,DG,35 - < 40 jaar,total,55.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,w1_IS,1.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,w2,18.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,w3,18.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,w4,14.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,w5,0.0,False
+2026-08,age,T,region,DG,40 - < 45 jaar,total,51.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,w1_IS,0.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,w1_UI,0.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,w2,24.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,w3,27.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,w4,18.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,w5,1.0,False
+2026-08,age,T,region,DG,45 - < 50 jaar,total,70.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,w1_IS,0.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,w1_UI,4.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,w2,33.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,w3,19.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,w4,11.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,w5,0.0,False
+2026-08,age,T,region,DG,50 - < 55 jaar,total,67.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,w1_IS,0.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,w1_UI,7.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,w2,28.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,w3,3.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,w4,21.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,w5,0.0,False
+2026-08,age,T,region,DG,55 - < 60 jaar,total,59.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,w1_IS,0.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,w1_UI,11.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,w2,28.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,w3,5.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,w4,55.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,w5,0.0,False
+2026-08,age,T,region,DG,60 - < 65 jaar,total,99.0,False
+2026-08,age,T,region,DG,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,T,region,DG,65 jaar en meer,w1_UI,4.0,False
+2026-08,age,T,region,DG,65 jaar en meer,w2,3.0,False
+2026-08,age,T,region,DG,65 jaar en meer,w3,0.0,False
+2026-08,age,T,region,DG,65 jaar en meer,w4,20.0,False
+2026-08,age,T,region,DG,65 jaar en meer,w5,0.0,False
+2026-08,age,T,region,DG,65 jaar en meer,total,27.0,False
+2026-08,age,T,region,DG,Totaal,w1_IS,53.0,False
+2026-08,age,T,region,DG,Totaal,w1_UI,26.0,False
+2026-08,age,T,region,DG,Totaal,w2,148.0,False
+2026-08,age,T,region,DG,Totaal,w3,177.0,False
+2026-08,age,T,region,DG,Totaal,w4,172.0,False
+2026-08,age,T,region,DG,Totaal,w5,5.0,False
+2026-08,age,T,region,DG,Totaal,total,581.0,False
+2026-08,age,T,region,BE,< 20 jaar,w1_IS,53.0,False
+2026-08,age,T,region,BE,< 20 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BE,< 20 jaar,w2,0.0,False
+2026-08,age,T,region,BE,< 20 jaar,w3,0.0,False
+2026-08,age,T,region,BE,< 20 jaar,w4,0.0,False
+2026-08,age,T,region,BE,< 20 jaar,w5,0.0,False
+2026-08,age,T,region,BE,< 20 jaar,total,53.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,w1_IS,5906.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,w2,1.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,w3,874.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,w4,375.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,w5,111.0,False
+2026-08,age,T,region,BE,20 - < 25 jaar,total,7267.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,w1_IS,4873.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,w2,4.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,w3,6186.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,w4,1707.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,w5,218.0,False
+2026-08,age,T,region,BE,25 - < 30 jaar,total,12988.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,w1_IS,1678.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,w2,831.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,w3,10306.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,w4,2413.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,w5,191.0,False
+2026-08,age,T,region,BE,30 - < 35 jaar,total,15419.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,w1_IS,120.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,w1_UI,0.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,w2,4056.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,w3,9000.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,w4,2506.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,w5,126.0,False
+2026-08,age,T,region,BE,35 - < 40 jaar,total,15808.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,w1_IS,33.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,w1_UI,68.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,w2,6731.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,w3,6193.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,w4,2600.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,w5,121.0,False
+2026-08,age,T,region,BE,40 - < 45 jaar,total,15746.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,w1_IS,24.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,w1_UI,729.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,w2,7371.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,w3,4749.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,w4,2629.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,w5,77.0,False
+2026-08,age,T,region,BE,45 - < 50 jaar,total,15579.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,w1_IS,26.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,w1_UI,1976.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,w2,7060.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,w3,3674.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,w4,2936.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,w5,58.0,False
+2026-08,age,T,region,BE,50 - < 55 jaar,total,15730.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,w1_IS,14.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,w1_UI,2827.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,w2,5924.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,w3,2031.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,w4,4912.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,w5,68.0,False
+2026-08,age,T,region,BE,55 - < 60 jaar,total,15776.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,w1_IS,6.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,w1_UI,2984.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,w2,4598.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,w3,512.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,w4,7166.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,w5,67.0,False
+2026-08,age,T,region,BE,60 - < 65 jaar,total,15333.0,False
+2026-08,age,T,region,BE,65 jaar en meer,w1_IS,0.0,False
+2026-08,age,T,region,BE,65 jaar en meer,w1_UI,546.0,False
+2026-08,age,T,region,BE,65 jaar en meer,w2,794.0,False
+2026-08,age,T,region,BE,65 jaar en meer,w3,38.0,False
+2026-08,age,T,region,BE,65 jaar en meer,w4,1645.0,False
+2026-08,age,T,region,BE,65 jaar en meer,w5,8.0,False
+2026-08,age,T,region,BE,65 jaar en meer,total,3031.0,False
+2026-08,age,T,region,BE,Totaal,w1_IS,12733.0,False
+2026-08,age,T,region,BE,Totaal,w1_UI,9130.0,False
+2026-08,age,T,region,BE,Totaal,w2,37370.0,False
+2026-08,age,T,region,BE,Totaal,w3,43563.0,False
+2026-08,age,T,region,BE,Totaal,w4,28889.0,False
+2026-08,age,T,region,BE,Totaal,w5,1045.0,False
+2026-08,age,T,region,BE,Totaal,total,132730.0,False
