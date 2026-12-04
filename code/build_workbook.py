@@ -52,6 +52,31 @@ def cell(spec, name, col):
     v = cells.loc[(spec, name), col]
     return round(float(v), 4) if col not in ("npers", "nrows") else int(v)
 
+def interval(spec, name):
+    """95% interval for the poverty risk of a SILC cell, on the SAME (weighted) basis as the
+    point estimate. Since 4 Dec 2026: weighted estimate +/- 1.96 x its standard error, which
+    silc_aggregates.do computes with the survey weights and clustered on the person.
+    Before, the workbook showed the Laplace interval on UNWEIGHTED person counts; where the
+    weights move the estimate (leefloon with another earner: 40.0% weighted, 48.8% unweighted)
+    the point estimate then fell outside its own interval (reviewer, 4 Dec 2026).
+    Exception: a cell where everyone is poor (or no one) has standard error 0, and the
+    +/- formula would give an interval of zero width. There we keep the Laplace interval
+    (uniform prior, Beta(k+1, n-k+1)), as in the note and in bootstrap_cells.do."""
+    p = float(cells.loc[(spec, name), "arop"])
+    se = float(cells.loc[(spec, name), "arop_se"])
+    if se > 0:
+        lo, hi = max(0.0, p - 1.96 * se), min(1.0, p + 1.96 * se)   # clipped to [0, 1]
+    else:
+        lo, hi = float(cells.loc[(spec, name), "la_l_pers"]), float(cells.loc[(spec, name), "la_u_pers"])
+        # At the boundary the Laplace interval never reaches the observed 100% (or 0%): its upper
+        # bound for 14 poor out of 14 is 99.8%. Close it at the boundary, as Jeffreys and
+        # Clopper-Pearson do, so the point estimate lies inside its interval.
+        if p == 1.0:
+            hi = 1.0
+        if p == 0.0:
+            lo = 0.0
+    return round(lo, 4), round(hi, 4)
+
 # RVA Tab 4.1.I theta (theta_excess.py): waves 1-3 observed; waves 4, 5 and the inschakeling
 # group get the value pooled over waves 1-3 (sum of excess / sum of observed transitions).
 th = {(r.wave, r.dest): r.theta for r in theta.itertuples()}
@@ -245,12 +270,15 @@ for k, (lab, use, name) in enumerate(silc_rows):
     put(INP, f"F{row}", cell("base", name, "gap"), "input", P1)
     put(INP, f"G{row}", cell("base", name, "npers"), "input", N0)
     put(INP, f"H{row}", cell("base", name, "nrows"), "input", N0)
-    put(INP, f"I{row}", cell("base", name, "la_l_pers"), "input", P1)
-    put(INP, f"J{row}", cell("base", name, "la_u_pers"), "input", P1)
+    lo, hi = interval("base", name)                         # weighted, see interval()
+    put(INP, f"I{row}", lo, "input", P1)
+    put(INP, f"J{row}", hi, "input", P1)
 row = B0 + 2 + len(silc_rows)
 para(INP, row, "Poverty line: 60% of the median equivalised disposable income, set per SILC year; "
      "negative incomes set to zero. Persons and observations are unweighted (one person can appear in "
-     "up to four SILC years). Intervals: Laplace (uniform prior, Beta(k+1, n-k+1)) on persons. The "
+     "up to four SILC years). Intervals: weighted estimate plus or minus 1.96 standard errors "
+     "(survey weights, clustered on the person); for the cell where all 14 persons are poor the "
+     "standard error is zero, so there the Laplace lower bound (uniform prior) on persons is shown, with 100% as upper bound. The "
      "cell 'no benefit, NO other earner' has 14 persons, below Eurostat's publication threshold of 20; "
      "in the 2019-2025 pool it has 38 persons, 98% poor (section C). Leefloon: anyone in a household "
      "that received social assistance at some point in the income year, so part-year recipients with "
@@ -759,6 +787,91 @@ for k, (lab, cne, coe) in enumerate(variants):
     put(SC, f"F{row}", f"=E{row}/ShiftShare!$K${T2T}-1", "link", P1)
     put(SC, f"G{row}", g, "link", N0, bold=(k == 0))
     put(SC, f"H{row}", f"=G{row}/ShiftShare!$G${T3T}-1", "link", P1)
+
+# --- 7. household members (sensitivity, 4 Dec 2026) --------------------------------------------
+# The main estimate counts PEOPLE WHO LOST A BENEFIT. Poverty is measured on household income, so
+# when such a person falls below the line, the partner and children fall with them. Needs
+# silc_aggregates.do v1.10 or later (hh_* and m_nkids* columns).
+# Which household size? The extra poor are people who were NOT poor without the reform (apart from
+# work, the reform raises nobody's income), so their households are those of the NON-poor in the
+# counterfactual cell: (all - poor) / (1 - AROP). In the second estimate, people who move into work
+# because of the reform LEAVE poverty; they were poor, so their households are those of the poor.
+# The poverty gap deepens for the poor and the newly poor alike: mean household size.
+# Couples who are both in the cell are counted once (the *_adj columns).
+if "hh_n_adj" in cells.columns:
+    H0 = LLROW + len(variants) + 3
+    section(SC, H0, "7. Counting household members too (sensitivity; the main estimate counts affected people)")
+    para(SC, H0 + 1, "Poverty is measured on household income. When someone who lost a benefit falls below "
+         "the line, the partner and children fall with them, and the main estimate does not count them. "
+         "Here the extra poor of each household type are multiplied by a household size from the BE-SILC "
+         "cell 'long-term unemployed, still on benefit' (2023-2025); the household does not change when the "
+         "benefit stops. The extra poor were NOT poor without the reform, so they get the size of the "
+         "non-poor households; people who leave poverty through work (second estimate) get the size of the "
+         "poor households; the poverty gap gets the mean size. Couples who are both long-term unemployed "
+         "are counted once. No bootstrap interval.", last_col=16)
+    header(SC, H0 + 2, 2, ["Household type", "Persons per extra poor person (non-poor households; used)",
+                           "Persons per person leaving poverty via work (poor households)",
+                           "Mean household size (used for the gap)", "Children per extra poor person",
+                           "Children per person leaving poverty", "SILC cell"], height=72)
+    MULT = {}
+    for k, (lab, g) in enumerate([("No other earner", "ne"), ("Other earner present", "oe")]):
+        row = H0 + 3 + k
+        MULT[g] = row
+        c = f"ltu_ub_{g}"
+        v = lambda col: float(cells.loc[("base", c), col])
+        a = v("arop")
+        put(SC, f"B{row}", lab, "text", bold=True)
+        put(SC, f"C{row}", round((v("hh_n_adj") - v("hh_poor_adj")) / (1 - a), 2), "input", DEC2, fill=YELLOW)
+        put(SC, f"D{row}", round(v("hh_poor_adj") / a, 2), "input", DEC2, fill=YELLOW)
+        put(SC, f"E{row}", round(v("hh_n_adj"), 2), "input", DEC2, fill=YELLOW)
+        put(SC, f"F{row}", round((v("m_nkids_adj") - v("kids_poor_adj")) / (1 - a), 2), "input", DEC2)
+        put(SC, f"G{row}", round(v("kids_poor_adj") / a, 2), "input", DEC2)
+        put(SC, f"H{row}", c, "text")
+    # per wave: the main estimate split by household type, then weighted
+    HW0 = H0 + 7
+    header(SC, HW0 - 1, 2, ["Wave", "Extra poor, no other earner", "Extra poor, other earner",
+                            "Check: minus ShiftShare (should be 0)", "FIRST ESTIMATE incl. household",
+                            "of which children", "Extra gap incl. household (person-eq.)",
+                            "Theta work (second estimate, VDAB matched)", "SECOND ESTIMATE incl. household",
+                            "of which children", "Extra gap incl. household, second estimate"], height=58)
+    c = lambda col, g: f"${col}${MULT[g]}"
+    def part(g, col, r1):
+        """Extra poor (col E) or extra gap (col F) carried by one household type, one wave."""
+        sw = "" if g == "ne" else "1-"
+        return (f"ShiftShare!$F{r1}*({sw}ShiftShare!$L{r1})*{I(col, 'socass_' + g)}"
+                f"+(ShiftShare!$G{r1}+ShiftShare!$H{r1})*({sw}ShiftShare!$M{r1})*{I(col, 'strict_' + g)}"
+                f"-ShiftShare!$J{r1}*({sw}ShiftShare!$K{r1})*{I(col, 'ltu_ub_' + g)}")
+    def work(g, r1, col="E"):
+        """Change per unit theta of work for one household type (ShiftShare table 4, split);
+        col E = poverty risk, F = poverty gap. Negative: people who leave poverty."""
+        sw = "" if g == "ne" else "1-"
+        return f"ShiftShare!$D{r1}*({sw}ShiftShare!$N{r1})*({I(col, 'trans_work_' + g)}-{I(col, 'ltu_ub_' + g)})"
+    for i in range(NW):
+        row, r1, r2 = HW0 + i, t(T1, i), t(T2, i)
+        put(SC, f"B{row}", f"=ShiftShare!$B{r1}", "link", bold=True)
+        put(SC, f"C{row}", "=" + part("ne", "E", r1), "link", N0)
+        put(SC, f"D{row}", "=" + part("oe", "E", r1), "link", N0)
+        put(SC, f"E{row}", f"=ROUND($C{row}+$D{row}-ShiftShare!$K{r2},6)", "link", N0)
+        put(SC, f"F{row}", f"=$C{row}*{c('C','ne')}+$D{row}*{c('C','oe')}", "formula", N0)
+        put(SC, f"G{row}", f"=$C{row}*{c('F','ne')}+$D{row}*{c('F','oe')}", "formula", N0)
+        put(SC, f"H{row}", f"=({part('ne', 'F', r1)})*{c('E','ne')}+({part('oe', 'F', r1)})*{c('E','oe')}", "link", N0)
+        put(SC, f"I{row}", f"=$E${TH0 + i}", "link", DEC2)
+        put(SC, f"J{row}", f"=$F{row}+$I{row}*({work('ne', r1)}*{c('D','ne')}+{work('oe', r1)}*{c('D','oe')})", "link", N0)
+        put(SC, f"K{row}", f"=$G{row}+$I{row}*({work('ne', r1)}*{c('G','ne')}+{work('oe', r1)}*{c('G','oe')})", "link", N0)
+        put(SC, f"L{row}", f"=$H{row}+$I{row}*({work('ne', r1, 'F')}*{c('E','ne')}+{work('oe', r1, 'F')}*{c('E','oe')})", "link", N0)
+    HWT = HW0 + NW
+    put(SC, f"B{HWT}", "Total", "text", bold=True)
+    for col in "CDEFGHJKL":
+        put(SC, f"{col}{HWT}", f"=SUM({col}{HW0}:{col}{HWT-1})", "formula", N0, bold=True)
+        SC[f"{col}{HWT}"].border = TOPLINE
+    put(SC, f"B{HWT+1}", "Belgian at-risk-of-poverty rate, incl. household members", "text")
+    put(SC, f"F{HWT+1}", f"=Inputs!$E${NAT[1]}+F{HWT}/Inputs!$E${NAT[0]}", "link", P2)
+    put(SC, f"J{HWT+1}", f"=Inputs!$E${NAT[1]}+J{HWT}/Inputs!$E${NAT[0]}", "link", P2)
+    put(SC, f"B{HWT+2}", "Upper variant: newly poor households as large as the mean (first estimate)", "text")
+    put(SC, f"F{HWT+2}", f"=$C${HWT}*{c('E','ne')}+$D${HWT}*{c('E','oe')}", "formula", N0)
+    para(SC, HWT + 3, "Yellow: the household sizes used; change them to test. The upper variant gives the "
+         "newly poor the mean household size instead of that of the non-poor. "
+         "code/sensitivity_household_duration.py gives the same numbers.", last_col=16)
 
 # ============================================================================================
 # 5. Sources
